@@ -1,0 +1,8 @@
+/work/
+/build/
+/backup/
+/tools/
+*.exe
+*.dll
+*.bin
+*.psb.m
