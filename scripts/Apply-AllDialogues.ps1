@@ -1,0 +1,14 @@
+param(
+    [Parameter(Mandatory = $true)][string]$ScenarioRoot,
+    [string]$TranslationRoot = (Join-Path $PSScriptRoot '..\translation')
+)
+$ErrorActionPreference = 'Stop'
+foreach ($file in Get-ChildItem -LiteralPath $TranslationRoot -Filter 'goto02-*.json' | Sort-Object Name) {
+    if ($file.Name -eq 'goto02-ca01-choices.json') { continue }
+    if ($file.Name -notmatch '^goto02-((?:op|ca)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$') {
+        throw "Unrecognised dialogue patch: $($file.Name)"
+    }
+    $scenario = Join-Path $ScenarioRoot ($Matches[1] + '.txt.scn.m.json')
+    if (-not (Test-Path -LiteralPath $scenario -PathType Leaf)) { throw "Missing scenario: $scenario" }
+    & (Join-Path $PSScriptRoot 'Apply-DialogueBlock.ps1') -ScenarioPath $scenario -TranslationsPath $file.FullName
+}
