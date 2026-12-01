@@ -14,7 +14,7 @@ function setLanguage(v,text,speaker){
  if(speaker && typeof v.disp==='string')v.disp=speaker;
 }
 for(const row of catalog){
- if(!/^ca01_(?:[0-9]{2}|mv[1-6]_0[1-3])$/.test(row.file))throw Error('Invalid file '+row.file);
+ if(!/^(?:ca01_(?:[0-9]{2}|mv[1-6]_0[1-3])|ca02_(?:[0-9]{2}|mv[1-4]_0[1-3]|mv5_0[1-5])|ca03_(?:[0-9]{2}|mv[1-6]_0[1-3])|tu_01)$/.test(row.file))throw Error('Invalid file '+row.file);
  const file=row.file+'.txt.scn.m.json',scene=load(file).scenes[row.scene];
  if(!scene||scene.label!==row.label||!Array.isArray(scene.selects)||scene.selects.length!==row.choices.length)throw Error('Scene mismatch '+row.file+':'+row.scene);
  const key=row.file+':'+row.label;if(seen.has(key))throw Error('Duplicate block '+key);seen.add(key);

@@ -4,8 +4,8 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 foreach ($file in Get-ChildItem -LiteralPath $TranslationRoot -Filter 'goto02-*.json' | Sort-Object Name) {
-    if ($file.Name -eq 'goto02-ca01-choices.json') { continue }
-    if ($file.Name -notmatch '^goto02-((?:op|ca)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$') {
+    if ($file.Name -in @('goto02-ca01-choices.json', 'goto02-ca02-choices.json', 'goto02-ca03-choices.json', 'goto02-tu-choices.json')) { continue }
+    if ($file.Name -notmatch '^goto02-((?:op|ca|tu)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$') {
         throw "Unrecognised dialogue patch: $($file.Name)"
     }
     $scenario = Join-Path $ScenarioRoot ($Matches[1] + '.txt.scn.m.json')

@@ -5,7 +5,7 @@ const patchRoot = process.argv[3] || 'translation';
 const rows = [], groups = {}, seen = new Set();
 const patches = new Map();
 for (const file of fs.readdirSync(patchRoot).filter(x => x.endsWith('.json'))) {
-  const m = file.match(/^goto02-((?:op|ca)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$/);
+  const m = file.match(/^goto02-((?:op|ca|tu)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$/);
   if (!m) continue;
   for (const p of JSON.parse(fs.readFileSync(path.join(patchRoot,file),'utf8'))) {
     const key = `${m[1]}:${p.scene}:${p.text}`;
