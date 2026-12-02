@@ -4,7 +4,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 foreach ($file in Get-ChildItem -LiteralPath $TranslationRoot -Filter 'goto02-*.json' | Sort-Object Name) {
-    if ($file.Name -in @('goto02-ca01-choices.json', 'goto02-ca02-choices.json', 'goto02-ca03-choices.json', 'goto02-tu-choices.json')) { continue }
+    if ($file.Name -in @('goto02-ca01-choices.json', 'goto02-ca02-choices.json', 'goto02-ca03-choices.json', 'goto02-ca04-choices.json', 'goto02-tu-choices.json')) { continue }
     if ($file.Name -notmatch '^goto02-((?:op|ca|tu)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$') {
         throw "Unrecognised dialogue patch: $($file.Name)"
     }
