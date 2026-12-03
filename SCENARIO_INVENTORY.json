@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "groups": {
     "addfile": {
       "files": 1,
@@ -61,8 +61,8 @@
       "scenes": 269,
       "dialogue": 2965,
       "englishDialogue": 2875,
-      "translated": 1148,
-      "englishTranslated": 1102,
+      "translated": 1491,
+      "englishTranslated": 1430,
       "choiceEntries": 99,
       "selectEntries": 111,
       "prompts": 23
@@ -183,8 +183,8 @@
     "scenes": 1850,
     "dialogue": 21548,
     "englishDialogue": 20768,
-    "translated": 13441,
-    "englishTranslated": 12961,
+    "translated": 13784,
+    "englishTranslated": 13289,
     "choiceEntries": 618,
     "selectEntries": 685,
     "prompts": 134
@@ -2461,8 +2461,8 @@
       "scenes": 4,
       "dialogue": 79,
       "englishDialogue": 73,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 79,
+      "englishTranslated": 73,
       "choiceEntries": 3,
       "selectEntries": 4,
       "prompts": 0
@@ -2472,8 +2472,8 @@
       "scenes": 1,
       "dialogue": 77,
       "englishDialogue": 74,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 77,
+      "englishTranslated": 74,
       "choiceEntries": 0,
       "selectEntries": 0,
       "prompts": 0
@@ -2483,8 +2483,8 @@
       "scenes": 1,
       "dialogue": 20,
       "englishDialogue": 20,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 20,
+      "englishTranslated": 20,
       "choiceEntries": 0,
       "selectEntries": 0,
       "prompts": 0
@@ -2494,8 +2494,8 @@
       "scenes": 4,
       "dialogue": 16,
       "englishDialogue": 16,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 16,
+      "englishTranslated": 16,
       "choiceEntries": 3,
       "selectEntries": 4,
       "prompts": 0
@@ -2505,8 +2505,8 @@
       "scenes": 1,
       "dialogue": 27,
       "englishDialogue": 25,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 27,
+      "englishTranslated": 25,
       "choiceEntries": 0,
       "selectEntries": 0,
       "prompts": 0
@@ -2516,8 +2516,8 @@
       "scenes": 1,
       "dialogue": 30,
       "englishDialogue": 30,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 30,
+      "englishTranslated": 30,
       "choiceEntries": 0,
       "selectEntries": 0,
       "prompts": 0
@@ -2527,8 +2527,8 @@
       "scenes": 3,
       "dialogue": 50,
       "englishDialogue": 48,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 50,
+      "englishTranslated": 48,
       "choiceEntries": 0,
       "selectEntries": 1,
       "prompts": 0
@@ -2538,8 +2538,8 @@
       "scenes": 1,
       "dialogue": 44,
       "englishDialogue": 42,
-      "translated": 0,
-      "englishTranslated": 0,
+      "translated": 44,
+      "englishTranslated": 42,
       "choiceEntries": 0,
       "selectEntries": 0,
       "prompts": 0
