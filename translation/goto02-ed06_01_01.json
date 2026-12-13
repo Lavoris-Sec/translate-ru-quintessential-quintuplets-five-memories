@@ -1,0 +1,140 @@
+[
+  {
+    "scene": 1,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "(Она назначила встречу здесь.\\n Где-то поблизости%p-2;――%p;)"
+  },
+  {
+    "scene": 1,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "(...Нашёл!)"
+  },
+  {
+    "scene": 1,
+    "text": 2,
+    "speaker": "???",
+    "translation": "К кому ты пришёл?"
+  },
+  {
+    "scene": 3,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Нино, это ты."
+  },
+  {
+    "scene": 3,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как..."
+  },
+  {
+    "scene": 3,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Что...!\\nЭто была Итика?!"
+  },
+  {
+    "scene": 5,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "...Мику."
+  },
+  {
+    "scene": 5,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как..."
+  },
+  {
+    "scene": 5,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Что...!\\nЭто была Итика?!"
+  },
+  {
+    "scene": 7,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Это ты, Ёцуба."
+  },
+  {
+    "scene": 7,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как..."
+  },
+  {
+    "scene": 7,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Что...!\\nЭто была Итика?!"
+  },
+  {
+    "scene": 9,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Ицуки, прости, что заставил ждать."
+  },
+  {
+    "scene": 9,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как..."
+  },
+  {
+    "scene": 9,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Что...!\\nЭто была Итика?!"
+  },
+  {
+    "scene": 10,
+    "text": 0,
+    "speaker": "Итика",
+    "translation": "...Жаль.\\nТы не смог меня узнать."
+  },
+  {
+    "scene": 10,
+    "text": 1,
+    "speaker": "Итика",
+    "translation": "Может, Футаро-куну\\nпока немного не хватает любви?"
+  },
+  {
+    "scene": 10,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "...Даже возразить нечего."
+  },
+  {
+    "scene": 10,
+    "text": 3,
+    "speaker": "Итика",
+    "translation": "Имя, которое ты только что назвал,\\nя пока сохраню в своём сердце."
+  },
+  {
+    "scene": 10,
+    "text": 4,
+    "speaker": "Итика",
+    "translation": "Но, может, воспользуюсь им, когда придёт время?"
+  },
+  {
+    "scene": 10,
+    "text": 5,
+    "speaker": "Футаро",
+    "translation": "Что%p-2;――%p;?!\\nЭто же%p-2;――"
+  },
+  {
+    "scene": 10,
+    "text": 6,
+    "speaker": "Итика",
+    "translation": "Шучу, шучу."
+  },
+  {
+    "scene": 10,
+    "text": 7,
+    "speaker": "Футаро",
+    "translation": "......"
+  }
+]

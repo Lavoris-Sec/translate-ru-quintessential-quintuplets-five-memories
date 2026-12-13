@@ -1,0 +1,146 @@
+[
+  {
+    "scene": 1,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "(Она назначила встречу здесь.\\n Где-то поблизости%p-2;――%p;)"
+  },
+  {
+    "scene": 1,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "(...Нашёл!)"
+  },
+  {
+    "scene": 1,
+    "text": 2,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 3,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Итика, я пришёл."
+  },
+  {
+    "scene": 3,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как."
+  },
+  {
+    "scene": 3,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "М-Мику?!"
+  },
+  {
+    "scene": 5,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Нино."
+  },
+  {
+    "scene": 5,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как."
+  },
+  {
+    "scene": 5,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "М-Мику?!"
+  },
+  {
+    "scene": 7,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Привет, Ёцуба."
+  },
+  {
+    "scene": 7,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как."
+  },
+  {
+    "scene": 7,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "М-Мику?!"
+  },
+  {
+    "scene": 9,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Ицуки, прости, что заставил ждать."
+  },
+  {
+    "scene": 9,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Вот как."
+  },
+  {
+    "scene": 9,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "М-Мику?!"
+  },
+  {
+    "scene": 10,
+    "text": 0,
+    "speaker": "Мику",
+    "translation": "Мы все верили, что ты справишься, Футаро...\\nНо у тебя не получилось."
+  },
+  {
+    "scene": 10,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "...Прости."
+  },
+  {
+    "scene": 10,
+    "text": 2,
+    "speaker": "Мику",
+    "translation": "Не волнуйся, я никому не скажу,\\nкакое имя ты назвал."
+  },
+  {
+    "scene": 10,
+    "text": 3,
+    "speaker": "Футаро",
+    "translation": "......"
+  },
+  {
+    "scene": 10,
+    "text": 4,
+    "speaker": "Мику",
+    "translation": "Слушай, Футаро?"
+  },
+  {
+    "scene": 10,
+    "text": 5,
+    "speaker": "Мику",
+    "translation": "Если бы ты признался мне,\\nсмог бы ты меня узнать, как тогда?"
+  },
+  {
+    "scene": 10,
+    "text": 6,
+    "speaker": "Футаро",
+    "translation": "Это..."
+  },
+  {
+    "scene": 10,
+    "text": 7,
+    "speaker": "Мику",
+    "translation": "Хи-хи, наверное, нет смысла спрашивать."
+  },
+  {
+    "scene": 10,
+    "text": 8,
+    "speaker": "Футаро",
+    "translation": "......"
+  }
+]

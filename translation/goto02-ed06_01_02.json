@@ -1,0 +1,140 @@
+[
+  {
+    "scene": 1,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "(Она назначила встречу здесь.\\n Где-то поблизости%p-2;――%p;)"
+  },
+  {
+    "scene": 1,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "(...Нашёл!)"
+  },
+  {
+    "scene": 1,
+    "text": 2,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 3,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Итика, я пришёл."
+  },
+  {
+    "scene": 3,
+    "text": 1,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 3,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Нино... Вот как..."
+  },
+  {
+    "scene": 5,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "...Мику, да?"
+  },
+  {
+    "scene": 5,
+    "text": 1,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 5,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Нино... Вот как..."
+  },
+  {
+    "scene": 7,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Привет, Ёцуба."
+  },
+  {
+    "scene": 7,
+    "text": 1,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 7,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Нино... Вот как..."
+  },
+  {
+    "scene": 9,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Ицуки, прости, что заставил ждать."
+  },
+  {
+    "scene": 9,
+    "text": 1,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 9,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Нино... Вот как..."
+  },
+  {
+    "scene": 10,
+    "text": 0,
+    "speaker": "Нино",
+    "translation": "Да."
+  },
+  {
+    "scene": 10,
+    "text": 1,
+    "speaker": "Нино",
+    "translation": "Сделаю вид, что не слышала, какое имя ты назвал."
+  },
+  {
+    "scene": 10,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "А-а, хорошо..."
+  },
+  {
+    "scene": 10,
+    "text": 3,
+    "speaker": "Нино",
+    "translation": "Ладно, я первая вернусь в отель."
+  },
+  {
+    "scene": 10,
+    "text": 4,
+    "speaker": "Футаро",
+    "translation": "Подожди!"
+  },
+  {
+    "scene": 10,
+    "text": 5,
+    "speaker": "Нино",
+    "translation": "И что изменится, если я подожду?\\nК тому же сейчас у меня нет настроения с тобой говорить."
+  },
+  {
+    "scene": 10,
+    "text": 6,
+    "speaker": "Нино",
+    "translation": "Я пойду."
+  },
+  {
+    "scene": 10,
+    "text": 7,
+    "speaker": "Футаро",
+    "translation": "......"
+  }
+]

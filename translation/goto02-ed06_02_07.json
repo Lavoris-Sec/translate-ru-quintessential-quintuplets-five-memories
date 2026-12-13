@@ -1,0 +1,380 @@
+[
+  {
+    "scene": 1,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "(Она назначила встречу здесь.\\n Где-то поблизости%p-2;――%p;)"
+  },
+  {
+    "scene": 1,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "(...Нашёл!)"
+  },
+  {
+    "scene": 1,
+    "text": 2,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 3,
+    "speaker": "Футаро",
+    "translation": "Привет, Ёцуба."
+  },
+  {
+    "scene": 1,
+    "text": 4,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 5,
+    "speaker": "Футаро",
+    "translation": "Ты ведь меня слышишь?\\nЁцуба, я пришёл к тебе."
+  },
+  {
+    "scene": 1,
+    "text": 6,
+    "speaker": "???",
+    "translation": "Очень жаль, но вы ошиблись."
+  },
+  {
+    "scene": 1,
+    "text": 7,
+    "speaker": "Футаро",
+    "translation": "Нет, не ошибся."
+  },
+  {
+    "scene": 1,
+    "text": 8,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 9,
+    "speaker": "Футаро",
+    "translation": "Молчать бесполезно.\\nЯ повторю сколько угодно раз: ты%p-2;――"
+  },
+  {
+    "scene": 1,
+    "text": 10,
+    "speaker": "Ёцуба",
+    "translation": "Простите!\\nМне нужна минуточка!"
+  },
+  {
+    "scene": 1,
+    "text": 11,
+    "speaker": "Футаро",
+    "translation": "А?.."
+  },
+  {
+    "scene": 1,
+    "text": 12,
+    "speaker": "Футаро",
+    "translation": "Эй, стой!\\nПочему ты убегаешь?!"
+  },
+  {
+    "scene": 1,
+    "text": 13,
+    "speaker": "Футаро",
+    "translation": "Ха... Ха... Уф..."
+  },
+  {
+    "scene": 1,
+    "text": 14,
+    "speaker": "Ёцуба",
+    "translation": "В-вы в порядке?"
+  },
+  {
+    "scene": 1,
+    "text": 15,
+    "speaker": "Футаро",
+    "translation": "Ха... Ха...\\nНаконец-то... загнал тебя в угол..."
+  },
+  {
+    "scene": 1,
+    "text": 16,
+    "speaker": "Ёцуба",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 17,
+    "speaker": "Футаро",
+    "translation": "Фух..."
+  },
+  {
+    "scene": 1,
+    "text": 18,
+    "speaker": "Футаро",
+    "translation": "Ладно, шучу.\\nТы ведь не всерьёз от меня убегала?"
+  },
+  {
+    "scene": 1,
+    "text": 19,
+    "speaker": "Ёцуба",
+    "translation": "А?.."
+  },
+  {
+    "scene": 1,
+    "text": 20,
+    "speaker": "Футаро",
+    "translation": "Если бы ты побежала всерьёз,\\nя бы не то что не догнал тебя,\\nа уже давно потерял из виду."
+  },
+  {
+    "scene": 1,
+    "text": 21,
+    "speaker": "Ёцуба",
+    "translation": "Ахаха..."
+  },
+  {
+    "scene": 1,
+    "text": 22,
+    "speaker": "Футаро",
+    "translation": "Ну и дела...\\nЗачем ты убежала?"
+  },
+  {
+    "scene": 1,
+    "text": 23,
+    "speaker": "Ёцуба",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 24,
+    "speaker": "Ёцуба",
+    "translation": "Эм, я не то чтобы убегала.\\nПросто немного растерялась."
+  },
+  {
+    "scene": 1,
+    "text": 25,
+    "speaker": "Футаро",
+    "translation": "И поэтому побежала?.."
+  },
+  {
+    "scene": 1,
+    "text": 26,
+    "speaker": "Ёцуба",
+    "translation": "Я думала, что как следует подготовилась.\\nНо..."
+  },
+  {
+    "scene": 1,
+    "text": 27,
+    "speaker": "Ёцуба",
+    "translation": "Когда вы назвали меня по имени, Уэсуги-сан,\\nя вдруг не смогла усидеть на месте."
+  },
+  {
+    "scene": 1,
+    "text": 28,
+    "speaker": "Футаро",
+    "translation": "Представь, каково мне,\\nкогда ты прямо при мне убегаешь."
+  },
+  {
+    "scene": 1,
+    "text": 29,
+    "speaker": "Ёцуба",
+    "translation": "Мне очень жаль."
+  },
+  {
+    "scene": 1,
+    "text": 30,
+    "speaker": "Футаро",
+    "translation": "Ладно, тогда скажу ещё раз."
+  },
+  {
+    "scene": 1,
+    "text": 31,
+    "speaker": "Ёцуба",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 32,
+    "speaker": "Футаро",
+    "translation": "Ёцуба.\\nЯ люблю тебя."
+  },
+  {
+    "scene": 1,
+    "text": 33,
+    "speaker": "Ёцуба",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 34,
+    "speaker": "Ёцуба",
+    "translation": "Почему именно я?"
+  },
+  {
+    "scene": 1,
+    "text": 35,
+    "speaker": "Футаро",
+    "translation": "А?"
+  },
+  {
+    "scene": 1,
+    "text": 36,
+    "speaker": "Ёцуба",
+    "translation": "Ведь, может быть, Уэсуги-сан,\\nвам больше подошёл бы кто-то лучше такой, как я."
+  },
+  {
+    "scene": 1,
+    "text": 37,
+    "speaker": "Футаро",
+    "translation": "Не говори о себе «такая, как я»."
+  },
+  {
+    "scene": 1,
+    "text": 38,
+    "speaker": "Ёцуба",
+    "translation": "А?"
+  },
+  {
+    "scene": 1,
+    "text": 39,
+    "speaker": "Футаро",
+    "translation": "Когда ты рядом, мне спокойно."
+  },
+  {
+    "scene": 1,
+    "text": 40,
+    "speaker": "Футаро",
+    "translation": "Так было всегда: и когда мне было трудно\\nработать репетитором, и когда я справлялся\\nсо школьными мероприятиями."
+  },
+  {
+    "scene": 1,
+    "text": 41,
+    "speaker": "Футаро",
+    "translation": "Даже в этой поездке ты всё время заботилась обо мне,\\nзабывая о себе."
+  },
+  {
+    "scene": 1,
+    "text": 42,
+    "speaker": "Ёцуба",
+    "translation": "Это потому, что... вы и остальные так старались,\\nи я хотела вас поддержать..."
+  },
+  {
+    "scene": 1,
+    "text": 43,
+    "speaker": "Футаро",
+    "translation": "Я сейчас здесь именно потому, что ты меня поддерживала."
+  },
+  {
+    "scene": 1,
+    "text": 44,
+    "speaker": "Ёцуба",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 45,
+    "speaker": "Футаро",
+    "translation": "Но это лишь мои собственные чувства.\\nПоэтому%p-2;――"
+  },
+  {
+    "scene": 1,
+    "text": 46,
+    "speaker": "Футаро",
+    "translation": "Ёцуба, расскажи,\\nчто ты чувствуешь ко мне."
+  },
+  {
+    "scene": 1,
+    "text": 47,
+    "speaker": "Ёцуба",
+    "translation": "...Уэсуги-сан, вы правда согласны быть со мной?"
+  },
+  {
+    "scene": 1,
+    "text": 48,
+    "speaker": "Футаро",
+    "translation": "Не отвечай вопросом на вопрос.\\nК тому же... ты ведь можешь представить,\\nчто я отвечу."
+  },
+  {
+    "scene": 1,
+    "text": 49,
+    "speaker": "Ёцуба",
+    "translation": "Примерно представляю..."
+  },
+  {
+    "scene": 1,
+    "text": 50,
+    "speaker": "Футаро",
+    "translation": "...Вот и хорошо."
+  },
+  {
+    "scene": 1,
+    "text": 51,
+    "speaker": "Футаро",
+    "translation": "Но я не могу представить,\\nчто ответишь ты."
+  },
+  {
+    "scene": 1,
+    "text": 52,
+    "speaker": "Ёцуба",
+    "translation": "......"
+  },
+  {
+    "scene": 1,
+    "text": 53,
+    "speaker": "Футаро",
+    "translation": "Хотя я знаю, какие слова хотел бы услышать."
+  },
+  {
+    "scene": 1,
+    "text": 54,
+    "speaker": "Ёцуба",
+    "translation": "Какие?"
+  },
+  {
+    "scene": 1,
+    "text": 55,
+    "speaker": "Футаро",
+    "translation": "Разве это не ясно и без слов%p-2;――"
+  },
+  {
+    "scene": 1,
+    "text": 56,
+    "speaker": "Ёцуба",
+    "translation": "Например, «я тоже вас люблю»?"
+  },
+  {
+    "scene": 1,
+    "text": 57,
+    "speaker": "Футаро",
+    "translation": "...Правда?!"
+  },
+  {
+    "scene": 1,
+    "text": 58,
+    "speaker": "Ёцуба",
+    "translation": "Но мои чувства немного другие."
+  },
+  {
+    "scene": 1,
+    "text": 59,
+    "speaker": "Футаро",
+    "translation": "А?.."
+  },
+  {
+    "scene": 1,
+    "text": 60,
+    "speaker": "Ёцуба",
+    "translation": "Я давно вас люблю."
+  },
+  {
+    "scene": 1,
+    "text": 61,
+    "speaker": "Футаро",
+    "translation": "!.."
+  },
+  {
+    "scene": 1,
+    "text": 62,
+    "speaker": "Ёцуба",
+    "translation": "Уэсуги-сан.\\nЯ люблю вас.\\nУже очень, о-очень давно... люблю."
+  }
+]

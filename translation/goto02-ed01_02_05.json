@@ -1,0 +1,92 @@
+[
+  {
+    "scene": 0,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Футаро, жених."
+  },
+  {
+    "scene": 0,
+    "text": 1,
+    "speaker": "Священник",
+    "translation": "Клянётесь ли вы любить, уважать и беречь невесту\\nв горе и радости, в болезни и здравии,\\nпока смерть не разлучит вас?"
+  },
+  {
+    "scene": 0,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Клянусь."
+  },
+  {
+    "scene": 1,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Итика, невеста."
+  },
+  {
+    "scene": 2,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Нино, невеста."
+  },
+  {
+    "scene": 3,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Мику, невеста."
+  },
+  {
+    "scene": 4,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Ёцуба, невеста."
+  },
+  {
+    "scene": 5,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Ицуки, невеста."
+  },
+  {
+    "scene": 6,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Клянётесь ли вы любить, уважать и беречь жениха\\nв горе и радости, в болезни и здравии,\\nпока смерть не разлучит вас?"
+  },
+  {
+    "scene": 7,
+    "text": 0,
+    "speaker": "Итика",
+    "translation": "Клянусь."
+  },
+  {
+    "scene": 8,
+    "text": 0,
+    "speaker": "Нино",
+    "translation": "Клянусь."
+  },
+  {
+    "scene": 9,
+    "text": 0,
+    "speaker": "Мику",
+    "translation": "Клянусь."
+  },
+  {
+    "scene": 10,
+    "text": 0,
+    "speaker": "Ёцуба",
+    "translation": "Клянусь."
+  },
+  {
+    "scene": 11,
+    "text": 0,
+    "speaker": "Ицуки",
+    "translation": "Клянусь."
+  },
+  {
+    "scene": 12,
+    "text": 0,
+    "speaker": "Священник",
+    "translation": "Можете поцеловать невесту."
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "scene": 1,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "(Она назначила встречу здесь.\\n Где-то поблизости%p-2;――%p;)"
+  },
+  {
+    "scene": 1,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "(...Нашёл!)"
+  },
+  {
+    "scene": 1,
+    "text": 2,
+    "speaker": "???",
+    "translation": "......"
+  },
+  {
+    "scene": 3,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Итика, я пришёл."
+  },
+  {
+    "scene": 3,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Эм..."
+  },
+  {
+    "scene": 3,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Ёцуба..."
+  },
+  {
+    "scene": 5,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Нино."
+  },
+  {
+    "scene": 5,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Эм..."
+  },
+  {
+    "scene": 5,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Ёцуба..."
+  },
+  {
+    "scene": 7,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "...Мику, да?"
+  },
+  {
+    "scene": 7,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Эм..."
+  },
+  {
+    "scene": 7,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Ёцуба..."
+  },
+  {
+    "scene": 9,
+    "text": 0,
+    "speaker": "Футаро",
+    "translation": "Ицуки, прости, что заставил ждать."
+  },
+  {
+    "scene": 9,
+    "text": 1,
+    "speaker": "???",
+    "translation": "Эм..."
+  },
+  {
+    "scene": 9,
+    "text": 2,
+    "speaker": "Футаро",
+    "translation": "Ёцуба..."
+  },
+  {
+    "scene": 10,
+    "text": 0,
+    "speaker": "Ёцуба",
+    "translation": "Да.\\nПростите, что это я..."
+  },
+  {
+    "scene": 10,
+    "text": 1,
+    "speaker": "Футаро",
+    "translation": "Вот как..."
+  },
+  {
+    "scene": 10,
+    "text": 2,
+    "speaker": "Ёцуба",
+    "translation": "А-эм!\\nПожалуйста, не расстраивайтесь так, Уэсуги-сан!"
+  },
+  {
+    "scene": 10,
+    "text": 3,
+    "speaker": "Ёцуба",
+    "translation": "На этот раз не получилось,\\nно, думаю, у вас ещё будет шанс."
+  },
+  {
+    "scene": 10,
+    "text": 4,
+    "speaker": "Ёцуба",
+    "translation": "Поэтому не сдавайтесь.\\nЯ тоже буду вас поддерживать,\\nтак что в следующий раз постарайтесь!"
+  },
+  {
+    "scene": 10,
+    "text": 5,
+    "speaker": "Футаро",
+    "translation": "......"
+  }
+]
