@@ -23,6 +23,17 @@ foreach ($translation in $translations) {
         throw "Dialogue index out of range in $TranslationsPath."
     }
     $values = $document.scenes[[int]$translation.scene].texts[[int]$translation.text][1][1]
+    if ($null -eq $values -and $translation.PSObject.Properties['createEnglishSlot'] -and $translation.createEnglishSlot -eq $true) {
+        $languages = $document.scenes[[int]$translation.scene].texts[[int]$translation.text][1]
+        if ($languages -isnot [System.Collections.IList] -or $languages.Count -lt 2 -or $null -ne $languages[1] -or
+            $null -eq $languages[0] -or $translation.speaker -isnot [string] -or [string]::IsNullOrWhiteSpace($translation.speaker) -or
+            $translation.translation -isnot [string] -or [string]::IsNullOrWhiteSpace($translation.translation)) {
+            throw "Cannot create missing language slot at scene $($translation.scene), text $($translation.text)."
+        }
+        $flat = $translation.translation -replace '\\n', ' '
+        $languages[1] = @($translation.speaker, $translation.translation, $flat.Length)
+        $values = $languages[1]
+    }
     if ($values -isnot [System.Collections.IList] -or $values.Count -lt 2) {
         throw "Unexpected dialogue structure for scene $($translation.scene), text $($translation.text)."
     }

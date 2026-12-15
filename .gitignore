@@ -6,3 +6,6 @@
 *.dll
 *.bin
 *.psb.m
+__pycache__/
+*.py[cod]
+*.log

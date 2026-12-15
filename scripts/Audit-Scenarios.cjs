@@ -5,7 +5,7 @@ const patchRoot = process.argv[3] || 'translation';
 const rows = [], groups = {}, seen = new Set();
 const patches = new Map();
 for (const file of fs.readdirSync(patchRoot).filter(x => x.endsWith('.json'))) {
-  const m = file.match(/^goto02-((?:op|ca|tu|ed)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$/);
+  const m = file.match(/^goto02-((?:op|ca|tu|ed|gr)[a-z0-9_]+?)(?:-part[0-9]+)?\.json$/);
   if (!m) continue;
   for (const p of JSON.parse(fs.readFileSync(path.join(patchRoot,file),'utf8'))) {
     const key = `${m[1]}:${p.scene}:${p.text}`;
@@ -18,7 +18,7 @@ for (const file of fs.readdirSync(root).filter(x=>x.endsWith('.txt.scn.m.json'))
   const base = file.replace('.txt.scn.m.json','');
   const group = base.match(/^(ca\d\d)/)?.[1] || base.match(/^[a-z]+/)?.[0] || 'other';
   const doc = JSON.parse(fs.readFileSync(path.join(root,file),'utf8'));
-  let dialogue=0, englishDialogue=0, translated=0, englishTranslated=0, selectEntries=0, choiceEntries=0, prompts=0, scenes=0;
+  let dialogue=0, englishDialogue=0, translated=0, englishTranslated=0, japaneseOnly=0, japaneseOnlyTranslated=0, selectEntries=0, choiceEntries=0, prompts=0, scenes=0;
   for (const [i,s] of (doc.scenes || []).entries()) {
     scenes++;
     if (english(s.selectInfo?.language?.[1]?.text)) prompts++;
@@ -29,14 +29,22 @@ for (const file of fs.readdirSync(root).filter(x=>x.endsWith('.txt.scn.m.json'))
       }
     }
     for (const [j,t] of (s.texts || []).entries()) {
-      const v=t?.[1]?.[1]; if (typeof v?.[1] !== 'string' || !v[1]) continue;
+      const v=t?.[1]?.[1];
+      if (typeof v?.[1] !== 'string' || !v[1]) {
+        const jp=t?.[1]?.[0]?.[1], key=`${base}:${i}:${j}`;
+        if (typeof jp === 'string' && jp) {
+          japaneseOnly++;
+          if (patches.get(key)?.createEnglishSlot === true) { japaneseOnlyTranslated++; seen.add(key); }
+        }
+        continue;
+      }
       dialogue++; if (english(v[1])) englishDialogue++;
       const key=`${base}:${i}:${j}`;
       if (patches.has(key)) { translated++; if(english(v[1])) englishTranslated++; seen.add(key); }
     }
   }
-  const r={file:base,scenes,dialogue,englishDialogue,translated,englishTranslated,choiceEntries,selectEntries,prompts}; rows.push(r);
-  const g=groups[group] ||= {files:0,scenes:0,dialogue:0,englishDialogue:0,translated:0,englishTranslated:0,choiceEntries:0,selectEntries:0,prompts:0};
+  const r={file:base,scenes,dialogue,englishDialogue,translated,englishTranslated,japaneseOnly,japaneseOnlyTranslated,choiceEntries,selectEntries,prompts}; rows.push(r);
+  const g=groups[group] ||= {files:0,scenes:0,dialogue:0,englishDialogue:0,translated:0,englishTranslated:0,japaneseOnly:0,japaneseOnlyTranslated:0,choiceEntries:0,selectEntries:0,prompts:0};
   g.files++; for (const key of Object.keys(g).filter(x=>x!=='files')) g[key]+=r[key];
 }
 const unmatched=[...patches.keys()].filter(k=>!seen.has(k));
