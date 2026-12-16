@@ -1,0 +1,2169 @@
+{
+  "states": {
+    "gamemode": [
+      "bt_select_off",
+      "bt_select_on",
+      "bt_select_w"
+    ],
+    "command": [
+      "bt_select_off",
+      "bt_select_on",
+      "bt_select_w"
+    ],
+    "option": [
+      "bt_catearw_off",
+      "bt_catearw_on",
+      "bt_catearw_w",
+      "bt_select_off",
+      "bt_select_on",
+      "bt_select_w",
+      "bt_nob_n",
+      "bt_nob_on",
+      "bt_nob_w"
+    ],
+    "saveload": [
+      "bt_catearw_off",
+      "bt_catearw_on",
+      "bt_catearw_w",
+      "thumb_cursor"
+    ],
+    "manual": [
+      "bt_down_n",
+      "bt_down_on",
+      "bt_down_ov",
+      "bt_up_n",
+      "bt_up_on",
+      "bt_up_ov"
+    ],
+    "dialog": [
+      "bt_n",
+      "bt_on",
+      "bt_w"
+    ]
+  },
+  "sample": "Пример\nтекста",
+  "labels": [
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_00new",
+      "rect": [
+        760,
+        547,
+        170,
+        44
+      ],
+      "text": "СТАРТ",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_01load",
+      "rect": [
+        740,
+        62,
+        275,
+        44
+      ],
+      "text": "ПРОДОЛЖИТЬ",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_02qload",
+      "rect": [
+        660,
+        237,
+        329,
+        50
+      ],
+      "text": "БЫСТРАЯ ЗАГРУЗКА",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_03option",
+      "rect": [
+        760,
+        502,
+        207,
+        43
+      ],
+      "text": "НАСТРОЙКИ",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_04cg",
+      "rect": [
+        660,
+        289,
+        335,
+        44
+      ],
+      "text": "ИЛЛЮСТРАЦИИ",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_07sound",
+      "rect": [
+        533,
+        833,
+        451,
+        44
+      ],
+      "text": "МУЗЫКА",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "bt_08man",
+      "rect": [
+        760,
+        335,
+        222,
+        44
+      ],
+      "text": "РУКОВОДСТВО",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "clr_start0",
+      "rect": [
+        916,
+        441,
+        63,
+        57
+      ],
+      "text": "Обычн.",
+      "style": "star"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "clr_start1",
+      "rect": [
+        660,
+        335,
+        98,
+        102
+      ],
+      "text": "Хор.!",
+      "style": "star"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "guide_clr",
+      "rect": [
+        533,
+        741,
+        424,
+        90
+      ],
+      "text": "Обычная\nконцовка",
+      "style": "note",
+      "region": [
+        80,
+        5,
+        118,
+        80
+      ]
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "guide_clr",
+      "rect": [
+        533,
+        741,
+        424,
+        90
+      ],
+      "text": "Хорошая\nконцовка",
+      "style": "note",
+      "region": [
+        296,
+        5,
+        125,
+        80
+      ]
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "guide_clr",
+      "rect": [
+        533,
+        741,
+        424,
+        90
+      ],
+      "text": "Об.",
+      "style": "star",
+      "region": [
+        18,
+        24,
+        54,
+        48
+      ]
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "guide_clr",
+      "rect": [
+        533,
+        741,
+        424,
+        90
+      ],
+      "text": "Хор.",
+      "style": "star",
+      "region": [
+        216,
+        12,
+        78,
+        72
+      ]
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "icon_name01",
+      "rect": [
+        760,
+        381,
+        167,
+        58
+      ],
+      "text": "Итика",
+      "style": "orange"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "icon_name02",
+      "rect": [
+        621,
+        505,
+        133,
+        58
+      ],
+      "text": "Нино",
+      "style": "pink"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "icon_name03",
+      "rect": [
+        621,
+        445,
+        135,
+        58
+      ],
+      "text": "Мику",
+      "style": "blue"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "icon_name04",
+      "rect": [
+        740,
+        1,
+        232,
+        59
+      ],
+      "text": "Ёцуба",
+      "style": "green"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "icon_name05",
+      "rect": [
+        760,
+        441,
+        154,
+        59
+      ],
+      "text": "Ицуки",
+      "style": "red"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "icon_name07",
+      "rect": [
+        929,
+        381,
+        81,
+        58
+      ],
+      "text": "Все",
+      "style": "orange"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd1",
+      "rect": [
+        1,
+        149,
+        657,
+        146
+      ],
+      "text": "[ЗАГРУЗКА]\nПродолжить игру с места\nсохранения.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd1b",
+      "rect": [
+        1,
+        1,
+        737,
+        146
+      ],
+      "text": "[БЫСТРАЯ ЗАГРУЗКА]\nЗагрузить быстрое или\nавтоматическое сохранение.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd2",
+      "rect": [
+        1,
+        889,
+        772,
+        96
+      ],
+      "text": "[НАСТРОЙКИ]\nИзменить параметры игры.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd3",
+      "rect": [
+        1,
+        741,
+        530,
+        146
+      ],
+      "text": "[ИЛЛЮСТРАЦИИ]\nПосмотреть открытые\nиллюстрации.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd4",
+      "rect": [
+        1,
+        593,
+        608,
+        146
+      ],
+      "text": "[СЦЕНЫ]\nЗаново посмотреть\nзнакомые сцены.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd5",
+      "rect": [
+        1,
+        445,
+        618,
+        146
+      ],
+      "text": "[ВИДЕО]\nПосмотреть открытые\nролики.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd6",
+      "rect": [
+        1,
+        297,
+        622,
+        146
+      ],
+      "text": "[МУЗЫКА]\nПослушать музыку\nиз игры.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#000",
+      "icon": "txmd7",
+      "rect": [
+        660,
+        149,
+        363,
+        86
+      ],
+      "text": "[РУКОВОДСТВО]\nКак играть.",
+      "style": "hint"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#001",
+      "icon": "bt_05scene",
+      "rect": [
+        1,
+        169,
+        435,
+        44
+      ],
+      "text": "СЦЕНЫ",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#001",
+      "icon": "bt_06movie",
+      "rect": [
+        438,
+        169,
+        429,
+        43
+      ],
+      "text": "ВИДЕО",
+      "style": "normal"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#001",
+      "icon": "title_tx",
+      "rect": [
+        1,
+        99,
+        726,
+        68
+      ],
+      "text": "ГЛАВНОЕ МЕНЮ",
+      "style": "orange"
+    },
+    {
+      "file": "gamemode",
+      "source": "text_en#001",
+      "icon": "txmd0",
+      "rect": [
+        1,
+        1,
+        738,
+        96
+      ],
+      "text": "[СТАРТ]\nНачать игру с самого начала.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_00save",
+      "rect": [
+        1903,
+        197,
+        136,
+        44
+      ],
+      "text": "СОХР.",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_01load2",
+      "rect": [
+        1884,
+        144,
+        145,
+        43
+      ],
+      "text": "ЗАГР.",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_02qload",
+      "rect": [
+        1,
+        600,
+        329,
+        50
+      ],
+      "text": "БЫСТРАЯ ЗАГРУЗКА",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_03option",
+      "rect": [
+        1421,
+        626,
+        207,
+        43
+      ],
+      "text": "НАСТРОЙКИ",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_08man",
+      "rect": [
+        1024,
+        616,
+        222,
+        44
+      ],
+      "text": "РУКОВОДСТВО",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_09map",
+      "rect": [
+        1903,
+        243,
+        116,
+        43
+      ],
+      "text": "КАРТА",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_10title",
+      "rect": [
+        1884,
+        99,
+        154,
+        43
+      ],
+      "text": "В МЕНЮ",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "bt_11modoru",
+      "rect": [
+        1421,
+        580,
+        435,
+        44
+      ],
+      "text": "К СЦЕНАМ",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "title_tx",
+      "rect": [
+        799,
+        533,
+        620,
+        81
+      ],
+      "text": "Меню игры",
+      "style": "orange"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_days",
+      "rect": [
+        1918,
+        344,
+        93,
+        53
+      ],
+      "text": "День",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route0",
+      "rect": [
+        332,
+        600,
+        325,
+        46
+      ],
+      "text": "Общий маршрут",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route1",
+      "rect": [
+        1429,
+        344,
+        487,
+        45
+      ],
+      "text": "Маршрут Итики",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route2",
+      "rect": [
+        1573,
+        482,
+        459,
+        45
+      ],
+      "text": "Маршрут Нино",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route3",
+      "rect": [
+        1573,
+        435,
+        461,
+        45
+      ],
+      "text": "Маршрут Мику",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route4",
+      "rect": [
+        1429,
+        297,
+        541,
+        45
+      ],
+      "text": "Маршрут Ёцубы",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route5",
+      "rect": [
+        1421,
+        533,
+        477,
+        45
+      ],
+      "text": "Маршрут Ицуки",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "tx_route6",
+      "rect": [
+        799,
+        616,
+        223,
+        45
+      ],
+      "text": "Все",
+      "style": "normal"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd11",
+      "rect": [
+        1,
+        502,
+        686,
+        96
+      ],
+      "text": "[СЦЕНЫ]\nВернуться к выбору сцен.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd1b",
+      "rect": [
+        799,
+        1,
+        737,
+        146
+      ],
+      "text": "[БЫСТРАЯ ЗАГРУЗКА]\nЗагрузить быстрое или\nавтоматическое сохранение.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd1sys",
+      "rect": [
+        799,
+        149,
+        657,
+        146
+      ],
+      "text": "[ЗАГРУЗКА]\nПродолжить игру с места\nсохранения.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd2",
+      "rect": [
+        799,
+        435,
+        772,
+        96
+      ],
+      "text": "[НАСТРОЙКИ]\nИзменить параметры игры.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd7",
+      "rect": [
+        1538,
+        197,
+        363,
+        86
+      ],
+      "text": "[РУКОВОДСТВО]\nКак играть.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd8",
+      "rect": [
+        1538,
+        99,
+        344,
+        96
+      ],
+      "text": "[СОХРАНИТЬ]\nЗаписать игру.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmd9",
+      "rect": [
+        799,
+        297,
+        628,
+        136
+      ],
+      "text": "[В МЕНЮ]\nВернуться на титульный экран\nбез сохранения.",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "txmdmap",
+      "rect": [
+        1538,
+        1,
+        508,
+        96
+      ],
+      "text": "[КАРТА]\nГде вы сейчас?",
+      "style": "hint"
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "win_state",
+      "rect": [
+        1,
+        1,
+        796,
+        499
+      ],
+      "text": "Выпускная поездка",
+      "style": "tab",
+      "region": [
+        68,
+        0,
+        475,
+        62
+      ]
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "win_state",
+      "rect": [
+        1,
+        1,
+        796,
+        499
+      ],
+      "text": "Маршрут",
+      "style": "tab",
+      "region": [
+        68,
+        167,
+        270,
+        62
+      ]
+    },
+    {
+      "file": "command",
+      "source": "text_en",
+      "icon": "win_state",
+      "rect": [
+        1,
+        1,
+        796,
+        499
+      ],
+      "text": "Очки Футаро",
+      "style": "tab",
+      "region": [
+        68,
+        337,
+        411,
+        62
+      ]
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "title_tx",
+      "rect": [
+        610,
+        1,
+        294,
+        66
+      ],
+      "text": "НАСТРОЙКИ",
+      "style": "orange"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a01speed",
+      "rect": [
+        532,
+        172,
+        480,
+        55
+      ],
+      "text": "Скорость текста",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a02auto",
+      "rect": [
+        1,
+        1,
+        607,
+        55
+      ],
+      "text": "Скорость автопоказа",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a03alpha",
+      "rect": [
+        1,
+        58,
+        600,
+        55
+      ],
+      "text": "Прозрачность окна",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a04skip",
+      "rect": [
+        539,
+        115,
+        483,
+        55
+      ],
+      "text": "Режим пропуска",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a05fullauto",
+      "rect": [
+        1,
+        229,
+        494,
+        55
+      ],
+      "text": "Автопоказ",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a06vskip",
+      "rect": [
+        757,
+        492,
+        262,
+        55
+      ],
+      "text": "Пропуск речи",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a07vive",
+      "rect": [
+        776,
+        549,
+        228,
+        45
+      ],
+      "text": "Вибрация",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a08rstick_ps4",
+      "rect": [
+        1,
+        172,
+        529,
+        55
+      ],
+      "text": "Правый стик",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a08rstick_sw",
+      "rect": [
+        1,
+        115,
+        536,
+        55
+      ],
+      "text": "Правый стик",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_a09asave",
+      "rect": [
+        1,
+        824,
+        301,
+        44
+      ],
+      "text": "Автосохранение",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b01master",
+      "rect": [
+        534,
+        286,
+        455,
+        44
+      ],
+      "text": "Общая громкость",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b02bgm",
+      "rect": [
+        906,
+        1,
+        115,
+        43
+      ],
+      "text": "Музыка",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b03se",
+      "rect": [
+        946,
+        229,
+        68,
+        44
+      ],
+      "text": "Звук",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b04voice",
+      "rect": [
+        825,
+        444,
+        163,
+        44
+      ],
+      "text": "Голоса",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b05voicebg",
+      "rect": [
+        497,
+        229,
+        447,
+        51
+      ],
+      "text": "Музыка при речи",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b06sysvoice",
+      "rect": [
+        610,
+        69,
+        390,
+        44
+      ],
+      "text": "Голос меню",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_b10mainlang",
+      "rect": [
+        1,
+        286,
+        531,
+        44
+      ],
+      "text": "Язык",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c01fuutarou",
+      "rect": [
+        1,
+        428,
+        349,
+        53
+      ],
+      "text": "Футаро Уэсуги",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c02itika",
+      "rect": [
+        430,
+        654,
+        350,
+        45
+      ],
+      "text": "Итика Накано",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c03nino",
+      "rect": [
+        430,
+        750,
+        317,
+        45
+      ],
+      "text": "Нино Накано",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c04miku",
+      "rect": [
+        1,
+        728,
+        318,
+        45
+      ],
+      "text": "Мику Накано",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c05yotuha",
+      "rect": [
+        1,
+        483,
+        401,
+        45
+      ],
+      "text": "Ёцуба Накано",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c06ituki",
+      "rect": [
+        1,
+        681,
+        337,
+        45
+      ],
+      "text": "Ицуки Накано",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c07raiha",
+      "rect": [
+        430,
+        492,
+        325,
+        55
+      ],
+      "text": "Райха Уэсуги",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c08nkpapa",
+      "rect": [
+        1,
+        530,
+        359,
+        45
+      ],
+      "text": "Маруо Накано",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c09uetiti",
+      "rect": [
+        430,
+        389,
+        350,
+        53
+      ],
+      "text": "Исанари Уэсуги",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_c10etc",
+      "rect": [
+        1,
+        911,
+        146,
+        45
+      ],
+      "text": "Прочие",
+      "style": "normal"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_cat_game",
+      "rect": [
+        430,
+        444,
+        393,
+        46
+      ],
+      "text": "ИГРА",
+      "style": "blue"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_cat_sound",
+      "rect": [
+        1,
+        332,
+        427,
+        46
+      ],
+      "text": "ЗВУК",
+      "style": "blue"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_cat_voice",
+      "rect": [
+        1,
+        380,
+        403,
+        46
+      ],
+      "text": "ГОЛОСА",
+      "style": "blue"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_kidoku",
+      "rect": [
+        783,
+        332,
+        222,
+        55
+      ],
+      "text": "Прочитанное",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_midoku",
+      "rect": [
+        362,
+        530,
+        63,
+        46
+      ],
+      "text": "Всё",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sageru",
+      "rect": [
+        430,
+        846,
+        249,
+        46
+      ],
+      "text": "Приглушать",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sample",
+      "rect": [
+        430,
+        894,
+        295,
+        38
+      ],
+      "text": "Образец текста",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_samplevoice",
+      "rect": [
+        1,
+        870,
+        323,
+        39
+      ],
+      "text": "Образец голоса",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sinai",
+      "rect": [
+        352,
+        428,
+        66,
+        45
+      ],
+      "text": "Нет",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sonomama",
+      "rect": [
+        749,
+        750,
+        249,
+        54
+      ],
+      "text": "Без изменений",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_suru",
+      "rect": [
+        301,
+        625,
+        80,
+        45
+      ],
+      "text": "Да",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys00",
+      "rect": [
+        430,
+        598,
+        299,
+        54
+      ],
+      "text": "Футаро Уэсуги",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys01",
+      "rect": [
+        1,
+        775,
+        300,
+        47
+      ],
+      "text": "Итика Накано",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys02",
+      "rect": [
+        749,
+        806,
+        273,
+        47
+      ],
+      "text": "Нино Накано",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys03",
+      "rect": [
+        741,
+        701,
+        275,
+        47
+      ],
+      "text": "Мику Накано",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys04",
+      "rect": [
+        430,
+        549,
+        344,
+        47
+      ],
+      "text": "Ёцуба Накано",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys05",
+      "rect": [
+        430,
+        797,
+        288,
+        47
+      ],
+      "text": "Ицуки Накано",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys06",
+      "rect": [
+        731,
+        598,
+        280,
+        54
+      ],
+      "text": "Райха Уэсуги",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys07",
+      "rect": [
+        1,
+        625,
+        298,
+        54
+      ],
+      "text": "Исанари Уэсуги",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys08",
+      "rect": [
+        430,
+        701,
+        309,
+        47
+      ],
+      "text": "Маруо Накано",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys10",
+      "rect": [
+        782,
+        389,
+        204,
+        53
+      ],
+      "text": "Японский",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys11",
+      "rect": [
+        749,
+        855,
+        154,
+        55
+      ],
+      "text": "Русский",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys12",
+      "rect": [
+        430,
+        332,
+        351,
+        55
+      ],
+      "text": "Китайский (упр.)",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_sys13",
+      "rect": [
+        1,
+        577,
+        350,
+        46
+      ],
+      "text": "Китайский (трад.)",
+      "style": "navy"
+    },
+    {
+      "file": "option",
+      "source": "text_en",
+      "icon": "tx_voicetezst",
+      "rect": [
+        782,
+        654,
+        212,
+        39
+      ],
+      "text": "Проверка голоса",
+      "style": "pink"
+    },
+    {
+      "file": "saveload",
+      "source": "saveload",
+      "icon": "clr_star0",
+      "rect": [
+        4046,
+        1,
+        38,
+        34
+      ],
+      "text": "Об.",
+      "style": "star"
+    },
+    {
+      "file": "saveload",
+      "source": "saveload",
+      "icon": "clr_star1",
+      "rect": [
+        3985,
+        1,
+        59,
+        60
+      ],
+      "text": "Хор.",
+      "style": "star"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "title_tx_load",
+      "rect": [
+        287,
+        1,
+        207,
+        66
+      ],
+      "text": "Загрузка",
+      "style": "orange"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "title_tx_qload",
+      "rect": [
+        1,
+        163,
+        464,
+        76
+      ],
+      "text": "Быстрая загрузка",
+      "style": "orange"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "title_tx_save",
+      "rect": [
+        287,
+        69,
+        194,
+        68
+      ],
+      "text": "Сохранить",
+      "style": "orange"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_alled",
+      "rect": [
+        1,
+        277,
+        244,
+        34
+      ],
+      "text": "Все концовки",
+      "style": "blue"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_date",
+      "rect": [
+        247,
+        314,
+        173,
+        34
+      ],
+      "text": "Время",
+      "style": "normal"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_day",
+      "rect": [
+        119,
+        313,
+        79,
+        32
+      ],
+      "text": "Дата",
+      "style": "normal"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_gooded",
+      "rect": [
+        250,
+        241,
+        246,
+        34
+      ],
+      "text": "Хорошая концовка",
+      "style": "red"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_no",
+      "rect": [
+        247,
+        277,
+        185,
+        35
+      ],
+      "text": "Ячейка",
+      "style": "normal"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_normaled",
+      "rect": [
+        1,
+        241,
+        247,
+        34
+      ],
+      "text": "Обычная концовка",
+      "style": "normal"
+    },
+    {
+      "file": "saveload",
+      "source": "text_en",
+      "icon": "tx_page",
+      "rect": [
+        1,
+        313,
+        116,
+        53
+      ],
+      "text": "Стр.",
+      "style": "blue"
+    },
+    {
+      "file": "manual",
+      "source": "text",
+      "icon": "txsys_3back",
+      "rect": [
+        1,
+        1,
+        63,
+        18
+      ],
+      "text": "Назад",
+      "style": "white"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_01",
+      "rect": [
+        1,
+        87,
+        351,
+        41
+      ],
+      "text": "ВЫБОР ГЕРОЯ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_02",
+      "rect": [
+        250,
+        259,
+        222,
+        41
+      ],
+      "text": "МЕНЮ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_03",
+      "rect": [
+        355,
+        43,
+        123,
+        40
+      ],
+      "text": "ПЕРЕХОД",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_04",
+      "rect": [
+        402,
+        302,
+        96,
+        41
+      ],
+      "text": "ПРОПУСК",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_05",
+      "rect": [
+        1,
+        216,
+        247,
+        41
+      ],
+      "text": "ПРОБА ГОЛОСА",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_06",
+      "rect": [
+        165,
+        302,
+        117,
+        41
+      ],
+      "text": "СТР.",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_07",
+      "rect": [
+        250,
+        216,
+        247,
+        41
+      ],
+      "text": "ОЗВУЧИТЬ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_08",
+      "rect": [
+        233,
+        345,
+        70,
+        41
+      ],
+      "text": "ИДТИ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_09",
+      "rect": [
+        1,
+        259,
+        247,
+        41
+      ],
+      "text": "ОЗВУЧИТЬ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_10",
+      "rect": [
+        1,
+        130,
+        328,
+        41
+      ],
+      "text": "СМЕНИТЬ РИСУНОК",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_11",
+      "rect": [
+        1,
+        173,
+        311,
+        41
+      ],
+      "text": "ЛИСТАТЬ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_12",
+      "rect": [
+        355,
+        1,
+        141,
+        40
+      ],
+      "text": "ВЫБОР",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_13",
+      "rect": [
+        118,
+        345,
+        113,
+        41
+      ],
+      "text": "ПУСК",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_14",
+      "rect": [
+        284,
+        302,
+        116,
+        41
+      ],
+      "text": "ДАЛЕЕ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_15",
+      "rect": [
+        314,
+        173,
+        196,
+        41
+      ],
+      "text": "СБРОС",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_16",
+      "rect": [
+        1,
+        1,
+        352,
+        41
+      ],
+      "text": "ПОДСКАЗКИ ВКЛ./ВЫКЛ.",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_17",
+      "rect": [
+        1,
+        302,
+        162,
+        41
+      ],
+      "text": "ВЫБРАТЬ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_18",
+      "rect": [
+        355,
+        85,
+        119,
+        41
+      ],
+      "text": "СТОП",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_19",
+      "rect": [
+        1,
+        345,
+        115,
+        41
+      ],
+      "text": "НАЗАД",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_20",
+      "rect": [
+        331,
+        130,
+        179,
+        41
+      ],
+      "text": "УБРАТЬ",
+      "style": "guide"
+    },
+    {
+      "file": "guide",
+      "source": "text_en",
+      "icon": "help_21",
+      "rect": [
+        1,
+        44,
+        352,
+        41
+      ],
+      "text": "ПОДРОБНО",
+      "style": "guide"
+    },
+    {
+      "file": "dialog",
+      "source": "text_en#000",
+      "icon": "tx_no",
+      "rect": [
+        1,
+        46,
+        77,
+        43
+      ],
+      "text": "НЕТ",
+      "style": "normal"
+    },
+    {
+      "file": "dialog",
+      "source": "text_en#000",
+      "icon": "tx_yes",
+      "rect": [
+        1,
+        1,
+        95,
+        43
+      ],
+      "text": "ДА",
+      "style": "normal"
+    },
+    {
+      "file": "dialog",
+      "source": "text_en#001",
+      "icon": "tx_ok",
+      "rect": [
+        1,
+        1,
+        74,
+        43
+      ],
+      "text": "ОК",
+      "style": "normal"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "autosave",
+      "rect": [
+        1,
+        1,
+        378,
+        78
+      ],
+      "text": "Автосохранение",
+      "style": "tab"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "next",
+      "rect": [
+        180,
+        161,
+        177,
+        82
+      ],
+      "text": "Далее",
+      "style": "tab"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "next2",
+      "rect": [
+        1,
+        161,
+        177,
+        98
+      ],
+      "text": "Прочитано\nДалее",
+      "style": "tab"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "quicksave",
+      "rect": [
+        1,
+        81,
+        378,
+        78
+      ],
+      "text": "Быстрое сохранение",
+      "style": "tab"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "status_auto",
+      "rect": [
+        1,
+        261,
+        155,
+        70
+      ],
+      "text": "Авто",
+      "style": "tab"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "status_skip",
+      "rect": [
+        359,
+        161,
+        147,
+        72
+      ],
+      "text": "Пропуск",
+      "style": "tab"
+    },
+    {
+      "file": "main",
+      "source": "text_en",
+      "icon": "win_help",
+      "rect": [
+        180,
+        245,
+        218,
+        62
+      ],
+      "text": "Меню",
+      "style": "tab"
+    },
+    {
+      "file": "title",
+      "source": "title",
+      "icon": "psb_a",
+      "rect": [
+        3085,
+        1297,
+        413,
+        82
+      ],
+      "text": "Нажмите А",
+      "style": "press"
+    },
+    {
+      "file": "title",
+      "source": "title",
+      "icon": "psb_any",
+      "rect": [
+        3501,
+        1297,
+        435,
+        67
+      ],
+      "text": "Нажмите любую кнопку",
+      "style": "press"
+    },
+    {
+      "file": "title",
+      "source": "title",
+      "icon": "psb_ps4",
+      "rect": [
+        3085,
+        1213,
+        457,
+        82
+      ],
+      "text": "Нажмите ○",
+      "style": "press"
+    },
+    {
+      "file": "title",
+      "source": "title",
+      "icon": "psb_ps4b",
+      "rect": [
+        3545,
+        1213,
+        457,
+        82
+      ],
+      "text": "Нажмите ×",
+      "style": "press"
+    }
+  ]
+}
