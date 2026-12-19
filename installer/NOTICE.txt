@@ -1,0 +1,11 @@
+Five Memories RU. Неофициальный некоммерческий перевод Lavoris-Sec.
+Для работы нужна установленная оригинальная Steam-версия игры 2507620, BuildID 13840887.
+Программа использует локальные файлы и не устанавливает системные компоненты.
+Исходные тексты перевода и сборщика: https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories
+Сторонние компоненты сохраняют собственные условия использования.
+FreeMote Toolkit 4.9.0, Ulysses Wu, CC BY-NC-SA 4.0, без изменений.
+https://github.com/UlyssesWu/FreeMote
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+PowerShell 7.7.0 (Microsoft), CPython 3.11.9 (Python Software Foundation),
+Pillow 12.1.1, NumPy 2.4.2, OpenCV 4.13.0.92 и fontTools 4.61.1.
+Лицензии и уведомления поставляются вместе с компонентами в пакете.

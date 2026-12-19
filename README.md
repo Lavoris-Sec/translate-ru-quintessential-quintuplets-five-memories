@@ -1,13 +1,21 @@
 # Русификатор The Quintessential Quintuplets: Five Memories Spent With You
 
-[Скачать ZIP с установщиком](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/archive/refs/heads/main.zip) · [Что проверено](#проверка) · [Сборка](#сборка-из-исходников) · [Сообщить об ошибке](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/issues)
+[Скачать ZIP исходников](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/archive/refs/heads/main.zip) · [Что проверено](#проверка) · [Сборка](#сборка-из-исходников) · [Сообщить об ошибке](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/issues)
 
 > [!IMPORTANT]
 > Это неофициальный некоммерческий перевод. Нужна легальная Steam-копия для Windows, AppID `2507620`, BuildID `13840887`. В архиве нет игры, её шрифтов и сторонних программ. Все права на оригинал принадлежат правообладателям. По вопросам использования материалов свяжитесь с владельцем репозитория или откройте issue.
 
 ## Установка
 
-**Бета-версия.** Запускайте `Install.cmd` из распакованного ZIP. Установщик создаёт русские архивы из файлов вашей игры. Готового автономного EXE в комплекте нет.
+**Автономный EXE подготовлен к тестированию.** Его исходники находятся в [installer](installer). Сборка для игроков распространяется отдельно от ZIP с исходным кодом. Перед публикацией проверяем перевод в игре.
+
+Если у вас есть два файла одного выпуска, положите рядом `QQ-FiveMemories-RU-Setup.exe` и `QQ-FiveMemories-RU-Setup.exe.sha256`. Закройте игру и запустите EXE. Он сверит SHA-256 и автоматически подберёт папки игры и сборки. Проверьте путь и нажмите **Установить перевод**. По завершении выберите в Steam английский язык игры. Для отката используйте **Вернуть оригиналы**. Дополнительно скачивать Python, PowerShell, Node.js или FreeMote для EXE не нужно.
+
+На одном диске потребуется 32 ГиБ свободного места. Если диски разные, оставьте 26 ГиБ на рабочем и 6 ГиБ на игровом. [Инструкция для EXE и сборщика](installer/README.md).
+
+### Установка из ZIP исходников
+
+Для этого способа нужны зависимости. Запустите `Install.cmd` из распакованной папки после подготовки окружения.
 
 1. Закройте игру. Если уже стоит старый патч, сначала верните оригиналы из его резервной копии. Проверка целостности в Steam тоже вернёт оригинальные файлы и может затронуть другие моды.
 2. Установите [Python 3.11 x64](https://www.python.org/downloads/windows/) с Tk и опцией добавления в PATH, [PowerShell 7](https://github.com/PowerShell/PowerShell/releases) и [Node.js](https://nodejs.org/). Распакуйте [FreeMote](https://github.com/UlyssesWu/FreeMote/releases) целиком. Проверена версия 4.9.0. Нужны `PsbDecompile.exe`, `PsBuild.exe`, `EmtConvert.exe` и их библиотеки.
@@ -18,7 +26,7 @@
 
 При несовпадении версии или контрольных сумм установка останавливается. При ошибке замены установщик пытается вернуть исходные файлы. Сохранения не меняются. Для установки нужны права записи в библиотеку Steam.
 
-### Откат
+### Откат через Install.cmd
 
 Закройте игру, запустите **Install.cmd**, выберите **2**, папку игры и резервную копию `steamapps\goto02-original-ДАТА-ВРЕМЯ` с файлом `prepared.json`. Проверьте путь и подтвердите восстановление. Резерв создаётся на диске игры, отдельно от `work`. При восстановлении оригиналы перемещаются обратно в игру. Если установку прервали, используйте этот же пункт до следующего запуска игры.
 
@@ -70,8 +78,9 @@ python -B scripts/Release.py install --game "D:\SteamLibrary\steamapps\common\go
 ## Структура проекта
 
 - [translation](translation) содержит реплики и варианты выбора, [subtitles](translation/subtitles) содержит субтитры.
+- [installer](installer) содержит исходники графического EXE, упаковщик и список проверенных зависимостей. [Portable.py](scripts/Portable.py) собирает ту же версию без Node.js.
 - [Release.py](scripts/Release.py) управляет сборкой, установкой и откатом. [Build-Scenario.ps1](scripts/Build-Scenario.ps1) и [Verify-Scenario.cjs](scripts/Verify-Scenario.cjs) отвечают за сценарии.
 - [scripts/graphics](scripts/graphics) содержит сборщик графики, [каталог атласов](scripts/graphics/motion/motion.json), [системные строки](scripts/graphics/motion/config.json), рецепты изображений и проверку установки. [scripts/rebuild](scripts/rebuild) содержит правку Humming и ранние вспомогательные скрипты.
 - [graphics/original-overlays](graphics/original-overlays) хранит авторские накладки ранней версии. Новые надписи рисуются по каталогам при сборке.
-- [preview](preview) и `Install-LocalPackage.cmd` относятся к старым тестовым пакетам. Для текущей версии используйте **Install.cmd**.
+- [preview](preview) и `Install-LocalPackage.cmd` относятся к старым тестовым пакетам. Используйте **Install.cmd** для исходников или автономный EXE для игроков.
 - [Глоссарий](GLOSSARY.md), [различия японской и английской версий](JAPANESE_ENGLISH_DIFFERENCES.md), [аудит](TRANSLATION_AUDIT.md), [инвентаризация](SCENARIO_INVENTORY.json) и [журнал проверок](docs/QA-JOURNAL.md) описывают работу с переводом. Исторические отчёты могут относиться к более ранним сборкам.
