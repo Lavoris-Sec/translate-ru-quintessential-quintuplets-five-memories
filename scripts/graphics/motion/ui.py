@@ -10,7 +10,7 @@ def draw(size,text,style='normal',limit=46):
     colors=dict(blue='#1548a0',orange='#d65315',red='#d33236',pink='#dc2181',green='#368515',navy='#151642',white='white',guide='white',press='white',tab='white',hint='#44171c',note='#44171c',star='#8c351c')
     c=colors.get(style,'#111528')
     edge=dict(press='#dd1946',tab='#27568a',guide='#161523').get(style,'white')
-    stroke=0 if style in ('hint','note','white') else min(5,max(1,h//15))
+    stroke=0 if style in ('hint','note','white','plate') else min(5,max(1,h//15))
     lines=text.split('\n')
     for s in range(min(limit,h),6,-1):
         font=ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf',s*3)
@@ -19,6 +19,7 @@ def draw(size,text,style='normal',limit=46):
         if height<=(h-2)*3 and max(b[2]-b[0] for b in boxes)<=(w-2)*3:break
     else:raise ValueError(text)
     im=Image.new('RGBA',(3*w,3*h));d=ImageDraw.Draw(im)
+    if style=='plate':d.rectangle((0,0,w*3,h*3),fill='#fffdf8')
     if style=='star':
         d.polygon([(w*(1.5+1.48*(1 if i%2==0 else .6)*math.sin(i*math.pi/5)),h*(1.6-1.55*(1 if i%2==0 else .6)*math.cos(i*math.pi/5))) for i in range(10)],fill='#ffb746' if text.startswith('О') else '#ff7094',outline='white',width=4)
     if style=='tab':d.rounded_rectangle((1,1,w*3-2,h*3-2),h,fill='#34649a',outline='white',width=5)

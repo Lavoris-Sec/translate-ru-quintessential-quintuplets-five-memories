@@ -1,4 +1,4 @@
-"""Reproduce the 18 Russian handbook/operation textures and duplicate warning
+"""Reproduce the Russian handbook, controller diagrams, story cards, tutorials and warning
 from the verified unmodified Steam image pair, then copy/repoint by appending.
 No archive, artwork, overlays, fonts or indexes are distributed with source.
 Usage: patch_image.py <windata> <new output directory> <FreeMote dir> <recipe dir>
@@ -18,7 +18,8 @@ EXPECTED = {
     'image_body.bin': 'efc6757adccd1d8672b7dfab1db1c04a19413f372c34e464ec037b944fc97d9f',
 }
 MANUALS = [f'man{i:03}_en' for i in range(1,18)] + ['operation_pc_en']
-TARGETS = MANUALS + ['warning_en']
+CARDS = [f'tuto_0{i}_en' for i in range(1,5)] + [f'ebg08{i}_en' for i in 'abcdefh'] + ['operation_ps4_en','operation_switch_en']
+TARGETS = MANUALS + ['warning_en'] + CARDS
 SUFFIX = '.psb.m'
 BODYSIZE = 5152924813
 CHUNK = 4*1024*1024
@@ -116,7 +117,10 @@ def main():
                     mini=x/'mini';mini.mkdir()
                     mini_image=mini/'image';mini_image.mkdir()
                     out_psb=mini_image/(n+SUFFIX)
-                    if n=='warning_en':
+                    if n in CARDS:
+                        import cards
+                        cards.apply(p,out_psb,n)
+                    elif n=='warning_en':
                         subprocess.run([sys.executable,'-B',str(recipe/'warning.py'),str(p),str(out_psb)],cwd=x,check=True)
                     else:
                         # Keep only this page in scratch. Reproduce manual.apply without

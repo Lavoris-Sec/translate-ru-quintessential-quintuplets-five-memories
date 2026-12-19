@@ -24,7 +24,7 @@ try{
  N "$FreeMote\PsbDecompile.exe" @('info-psb','-k','523aad2de7132','-l','131','-o',$rp,(Join-Path $m 'output\motion_info.psb.m'))
  N $Python @('-B',(Join-Path $u 'pack.py'))
  $out=Join-Path $m 'donors';$null=New-Item -ItemType Directory -Path $out
- foreach($k in 'command','dialog','guide','manual','option','saveload','title'){[IO.File]::Copy((Join-Path $m "final\motion\motion\$k.psb.m"),(Join-Path $out "$k.psb.m"),$false)}
+ foreach($k in 'command','dialog','guide','manual','option','saveload','title','cgselect','musicmode','map','move','main_telop2','emotion','scenetitle','loading','scenemove'){[IO.File]::Copy((Join-Path $m "final\motion\motion\$k.psb.m"),(Join-Path $out "$k.psb.m"),$false)}
  N $Python @('-B',(Join-Path $u 'Apply-EndingBadges.py'),(Join-Path $m 'packed\motion\motion\gamemode.psb.m'),(Join-Path $m 'final\motion\motion\gamemode.psb.m'),(Join-Path $out 'gamemode.psb.m'))
  $compact=Join-Path $m 'compact';N $Python @('-B',(Join-Path $u 'Apply-CompactHud.py'),(Join-Path $m 'base\motion\motion'),$compact)
  $one=Join-Path $m 'main-compact-raw.psb';N "$FreeMote\PsBuild.exe" @('-ns','-o',$one,(Join-Path $compact 'main.psb.m.json'))
@@ -37,7 +37,7 @@ import os
 from pathlib import Path
 import confession_recipe as c
 p=Path(os.environ['GOTO02_WORK'])
-for k in ('kokuhaku','scenemove'):
+for k in ('kokuhaku',):
  raw=(p/'packed'/'motion'/'motion'/f'{k}.psb.m').read_bytes()
  d=c.apply(raw,k,p,Path(os.environ['GOTO02_TOOLS']))
  with (p/'donors'/f'{k}.psb.m').open('xb') as f:f.write(d)

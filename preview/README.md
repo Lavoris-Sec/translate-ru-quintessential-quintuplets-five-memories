@@ -1,3 +1,5 @@
+> Архивный документ ранней версии. Актуальный установщик и проверка описаны в [README](../README.md).
+
 # Experimental rebuild sources, not a finished installer
 
 The recipes take clean resources obtained from the user's Steam copy.

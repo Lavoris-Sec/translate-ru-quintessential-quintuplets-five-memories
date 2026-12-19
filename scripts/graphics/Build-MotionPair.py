@@ -3,7 +3,7 @@ import argparse, hashlib, json, shutil, subprocess
 from pathlib import Path
 KEY="523aad2de7132"
 OLD={"motion_info.psb.m":"19f61f4c01574a9d570acd98ddaadC1e36605f56b1abce6cb16bd247fee849c6".lower(),"motion_body.bin":"a29a77f2ccb419a8e502550761ddcaa26438c70aa89b5c6d8aa567f25d8bfd9b"}
-ALL={"command","dialog","gamemode","guide","kokuhaku","logo","main","manual","option","saveload","scenemove","title"}
+ALL={"command","dialog","gamemode","guide","kokuhaku","logo","main","manual","option","saveload","scenemove","loading","title","cgselect","musicmode","map","move","main_telop2","emotion","scenetitle"}
 def sha(p):
  with p.open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()
 def read(p):return json.loads(p.read_text(encoding="utf-8-sig"))

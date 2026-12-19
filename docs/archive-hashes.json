@@ -1,0 +1,27 @@
+{
+  "before": {
+    "scenario_info.psb.m": "765a1ce6d0852d7a4f3cf46d71e804c88e03114ded9f1a6c9d27797ea22a31a1",
+    "scenario_body.bin": "61eb484a22d816bf4c3316696621c5df222e0bc6b0617e8f1c2d850798bba8fb",
+    "config_info.psb.m": "8a844d79dc3be26f8c9c0d8b850ae35ab289974ef1b2f362c41880917ae518fd",
+    "config_body.bin": "4bda00edbe42120ba5f525d915ab4dadc5f26251c6c62ed978f885928a6b0f83",
+    "font_info.psb.m": "12a2daa554b058da952696d37425a953874264508e6b351e8230156d50a7d2ff",
+    "font_body.bin": "e8523782af18a73cee8fe2a12b102d17e286660237d57067d92318bc2c808c17",
+    "motion_info.psb.m": "19f61f4c01574a9d570acd98ddaadc1e36605f56b1abce6cb16bd247fee849c6",
+    "motion_body.bin": "a29a77f2ccb419a8e502550761ddcaa26438c70aa89b5c6d8aa567f25d8bfd9b",
+    "image_info.psb.m": "ea95c329ad54c633ded0a6b8af7533340b616721973d1a5d72bff3c781c76826",
+    "image_body.bin": "efc6757adccd1d8672b7dfab1db1c04a19413f372c34e464ec037b944fc97d9f"
+  },
+  "after": {
+    "scenario_info.psb.m": "e34f03e245800d3f0f58f342c81a3cb94bf198fff8c115c8a92b92612fc72700",
+    "scenario_body.bin": "f6190646c7325a64bf784859981e2a847c6a344b6f0f2f7c4a5750741ef8fed8",
+    "config_info.psb.m": "fe3ef3ce37dcd2d3ef24f50311a31b0d21e01e273a68b29b511cd99b8b672f36",
+    "config_body.bin": "ef1645367b3c3aaf0dabe72683f2782b07487af963e0244940d1224425bb3b98",
+    "font_info.psb.m": "19e5cec1207be925fd936ab23e7c7570708b24c1fb85e238dfcdc125c15fa331",
+    "font_body.bin": "b3b42bf9bf1b81b1325c4cfb73904248774fa9a2b23c287c9575eccbe1e8cae2",
+    "motion_info.psb.m": "ded19723c8bba0be8cf8ee6038d5207093b071edfe10022e8dee2b377ba68c89",
+    "motion_body.bin": "56998bcfa800c3e6d715691d719519dd9c5ca1f20068107cb9a914fb020b6a8a",
+    "image_info.psb.m": "ec798328ef723740de7d1bf1ac62d3fc253e8fd86a35603de3f39db76d7f338a",
+    "image_body.bin": "66bfa2dfaf373de2455177d6c248e037fe21e020c123c0be233a3961ceab465f"
+  },
+  "steam_build": "13840887"
+}

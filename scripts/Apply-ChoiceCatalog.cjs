@@ -10,7 +10,7 @@ const list=load('scenelist.scn.m.json');
 let choices=0,prompts=0; const seen=new Set();
 function setLanguage(v,text,speaker){
  if(!v || typeof v.text!=='string' || typeof v.searchtext!=='string' || typeof v.speechtext!=='string') throw Error('Unexpected language structure');
- v.text=text; v.searchtext=text.replace(/\\n/g,' '); v.speechtext=v.searchtext;
+ v.text=text; if(typeof v.textlength==='number')v.textlength=text.length; v.searchtext=text.replace(/\\n/g,' '); v.speechtext=v.searchtext;
  if(speaker && typeof v.disp==='string')v.disp=speaker;
 }
 for(const row of catalog){

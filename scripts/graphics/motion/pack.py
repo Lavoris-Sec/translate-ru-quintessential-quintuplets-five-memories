@@ -31,6 +31,7 @@ def prepare():
             if t['type']=='DXT5':
                 # Only touch compressed 4x4 blocks intersecting changed sprites.
                 for r in rows:
+                    if r["source"] != k: continue
                     x,y,w,h=r['rect']
                     for line in range((y-1)//4,(y+h)//4+1):
                         l=(line*t['width']//4+(x-1)//4)*16

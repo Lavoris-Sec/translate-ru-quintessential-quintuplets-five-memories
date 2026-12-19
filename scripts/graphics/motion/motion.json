@@ -2164,6 +2164,3379 @@
       ],
       "text": "Нажмите ×",
       "style": "press"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "title_tx_cg",
+      "rect": [
+        293,
+        145,
+        472,
+        68
+      ],
+      "text": "Иллюстрации",
+      "style": "orange"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "title_tx_movie",
+      "rect": [
+        293,
+        73,
+        601,
+        68
+      ],
+      "text": "Видео",
+      "style": "orange"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "title_tx_scene",
+      "rect": [
+        293,
+        1,
+        609,
+        68
+      ],
+      "text": "Сцены",
+      "style": "orange"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name1",
+      "rect": [
+        293,
+        217,
+        312,
+        47
+      ],
+      "text": "Итика Накано",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name11",
+      "rect": [
+        1,
+        205,
+        143,
+        46
+      ],
+      "text": "Игра",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name12",
+      "rect": [
+        1,
+        165,
+        244,
+        37
+      ],
+      "text": "Окинава",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name2",
+      "rect": [
+        589,
+        269,
+        291,
+        47
+      ],
+      "text": "Нино Накано",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name3",
+      "rect": [
+        293,
+        269,
+        293,
+        47
+      ],
+      "text": "Мику Накано",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name4",
+      "rect": [
+        293,
+        321,
+        309,
+        46
+      ],
+      "text": "Ёцуба Накано",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name5",
+      "rect": [
+        609,
+        217,
+        310,
+        47
+      ],
+      "text": "Ицуки Накано",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_name6",
+      "rect": [
+        149,
+        205,
+        137,
+        46
+      ],
+      "text": "Прочее",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_page",
+      "rect": [
+        905,
+        1,
+        116,
+        53
+      ],
+      "text": "Стр.",
+      "style": "normal"
+    },
+    {
+      "file": "cgselect",
+      "source": "text_en",
+      "icon": "tx_tassei",
+      "rect": [
+        769,
+        145,
+        218,
+        43
+      ],
+      "text": "Прогресс",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm01",
+      "rect": [
+        1,
+        1,
+        762,
+        55
+      ],
+      "text": "Пять воспоминаний с тобой",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm02",
+      "rect": [
+        1,
+        476,
+        400,
+        53
+      ],
+      "text": "Поездка на пять звёзд",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm03",
+      "rect": [
+        765,
+        96,
+        696,
+        55
+      ],
+      "text": "Необычные будни",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm04",
+      "rect": [
+        1444,
+        153,
+        534,
+        55
+      ],
+      "text": "Наше будущее",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm05",
+      "rect": [
+        1463,
+        96,
+        575,
+        55
+      ],
+      "text": "Небо, море, ты и я",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm06",
+      "rect": [
+        1185,
+        402,
+        291,
+        53
+      ],
+      "text": "Свидание в поездке",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm07",
+      "rect": [
+        1,
+        419,
+        415,
+        55
+      ],
+      "text": "Спутанные нити",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm08",
+      "rect": [
+        765,
+        459,
+        406,
+        55
+      ],
+      "text": "Настроение на высоте!",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm09",
+      "rect": [
+        1,
+        220,
+        616,
+        55
+      ],
+      "text": "Впятером веселее!",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm10",
+      "rect": [
+        1535,
+        324,
+        432,
+        55
+      ],
+      "text": "Как распутать узел",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm11",
+      "rect": [
+        765,
+        1,
+        882,
+        45
+      ],
+      "text": "И такое бывает?",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm12",
+      "rect": [
+        1,
+        115,
+        691,
+        55
+      ],
+      "text": "Нити, что нас связали",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm13",
+      "rect": [
+        765,
+        402,
+        418,
+        55
+      ],
+      "text": "Куда сегодня?",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm14",
+      "rect": [
+        418,
+        419,
+        251,
+        43
+      ],
+      "text": "Свободное время",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm15",
+      "rect": [
+        1649,
+        1,
+        367,
+        45
+      ],
+      "text": "Испытание для тебя",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm16",
+      "rect": [
+        1535,
+        267,
+        491,
+        55
+      ],
+      "text": "Чувства в словах",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm17",
+      "rect": [
+        1,
+        58,
+        701,
+        55
+      ],
+      "text": "В этот день пять лет спустя",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm18",
+      "rect": [
+        1535,
+        381,
+        508,
+        45
+      ],
+      "text": "Клятва на двоих",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm19",
+      "rect": [
+        765,
+        153,
+        677,
+        55
+      ],
+      "text": "Твёрдое решение",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm20",
+      "rect": [
+        1,
+        372,
+        513,
+        45
+      ],
+      "text": "Твой ответ",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm21",
+      "rect": [
+        765,
+        516,
+        456,
+        46
+      ],
+      "text": "Тема Итики",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm22",
+      "rect": [
+        1,
+        579,
+        412,
+        45
+      ],
+      "text": "Тема Нино",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm23",
+      "rect": [
+        1606,
+        48,
+        407,
+        46
+      ],
+      "text": "Тема Мику",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm24",
+      "rect": [
+        765,
+        354,
+        527,
+        46
+      ],
+      "text": "Тема Ёцубы",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm25",
+      "rect": [
+        1,
+        531,
+        446,
+        46
+      ],
+      "text": "Тема Ицуки",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm26",
+      "rect": [
+        1535,
+        532,
+        443,
+        45
+      ],
+      "text": "Тема Райхи",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm27",
+      "rect": [
+        765,
+        210,
+        768,
+        46
+      ],
+      "text": "Любимая Итика",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm28",
+      "rect": [
+        1,
+        277,
+        725,
+        45
+      ],
+      "text": "Любимая Нино",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm29",
+      "rect": [
+        765,
+        258,
+        722,
+        46
+      ],
+      "text": "Любимая Мику",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm30",
+      "rect": [
+        765,
+        48,
+        839,
+        46
+      ],
+      "text": "Любимая Ёцуба",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm31",
+      "rect": [
+        1,
+        172,
+        761,
+        46
+      ],
+      "text": "Любимая Ицуки",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm32",
+      "rect": [
+        765,
+        564,
+        421,
+        47
+      ],
+      "text": "Тема Райхи (резерв)",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm33",
+      "rect": [
+        1535,
+        428,
+        500,
+        45
+      ],
+      "text": "Это ещё что значит?",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm34",
+      "rect": [
+        765,
+        306,
+        681,
+        46
+      ],
+      "text": "Словно на дне моря",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm35",
+      "rect": [
+        1535,
+        210,
+        504,
+        55
+      ],
+      "text": "Чувства расцветают",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm36",
+      "rect": [
+        1535,
+        475,
+        405,
+        55
+      ],
+      "text": "Тревога в воздухе",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "bgm_en",
+      "icon": "tx_bgm37",
+      "rect": [
+        1,
+        324,
+        581,
+        46
+      ],
+      "text": "Неразрешимая задача",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "ani_playing",
+      "rect": [
+        841,
+        50,
+        87,
+        25
+      ],
+      "text": "Звучит",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "title_tx_sound",
+      "rect": [
+        1,
+        1,
+        632,
+        68
+      ],
+      "text": "Музыка",
+      "style": "normal"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name1",
+      "rect": [
+        205,
+        71,
+        201,
+        48
+      ],
+      "text": "Итика Накано",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name2",
+      "rect": [
+        408,
+        71,
+        200,
+        48
+      ],
+      "text": "Нино Накано",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name3",
+      "rect": [
+        635,
+        50,
+        204,
+        48
+      ],
+      "text": "Мику Накано",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name4",
+      "rect": [
+        1,
+        71,
+        202,
+        48
+      ],
+      "text": "Ёцуба Накано",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name5",
+      "rect": [
+        635,
+        100,
+        200,
+        48
+      ],
+      "text": "Ицуки Накано",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name6",
+      "rect": [
+        635,
+        1,
+        240,
+        47
+      ],
+      "text": "Райха Уэсуги",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_name7",
+      "rect": [
+        877,
+        1,
+        125,
+        47
+      ],
+      "text": "Прочее",
+      "style": "red"
+    },
+    {
+      "file": "musicmode",
+      "source": "text_en",
+      "icon": "tx_tassei",
+      "rect": [
+        1,
+        121,
+        218,
+        43
+      ],
+      "text": "Прогресс",
+      "style": "normal"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_00",
+      "rect": [
+        2269,
+        1551,
+        985,
+        164
+      ],
+      "text": "Рядом с тобой",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_01",
+      "rect": [
+        2269,
+        1416,
+        1567,
+        133
+      ],
+      "text": "Поцелуй на сто баллов",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_02",
+      "rect": [
+        2269,
+        755,
+        1610,
+        163
+      ],
+      "text": "Что можно и нельзя сказать",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_03",
+      "rect": [
+        2269,
+        1086,
+        1610,
+        162
+      ],
+      "text": "В каком темпе нам идти вдвоём",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_04",
+      "rect": [
+        2269,
+        920,
+        1598,
+        164
+      ],
+      "text": "Чувства, о которых хочешь узнать",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_05",
+      "rect": [
+        1,
+        1343,
+        1402,
+        164
+      ],
+      "text": "На перекрёстке",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_06",
+      "rect": [
+        1,
+        681,
+        1629,
+        162
+      ],
+      "text": "Ты моя опора",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_07",
+      "rect": [
+        1,
+        1011,
+        1593,
+        164
+      ],
+      "text": "Пока сияет любовь",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_08",
+      "rect": [
+        1,
+        515,
+        1628,
+        164
+      ],
+      "text": "Обмен словами и чувствами",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_09",
+      "rect": [
+        1,
+        1509,
+        1329,
+        132
+      ],
+      "text": "Хочу его увидеть",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_10",
+      "rect": [
+        1,
+        1177,
+        1580,
+        164
+      ],
+      "text": "От всего сердца",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_11",
+      "rect": [
+        1,
+        1,
+        1132,
+        255
+      ],
+      "text": "Пять невест\nИтика",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_12",
+      "rect": [
+        1135,
+        258,
+        1132,
+        254
+      ],
+      "text": "Пять невест\nНино",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_13",
+      "rect": [
+        1135,
+        1,
+        1132,
+        255
+      ],
+      "text": "Пять невест\nМику",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_14",
+      "rect": [
+        2269,
+        1,
+        1132,
+        255
+      ],
+      "text": "Пять невест\nЁцуба",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_15",
+      "rect": [
+        1,
+        258,
+        1132,
+        255
+      ],
+      "text": "Пять невест\nИцуки",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_16",
+      "rect": [
+        2269,
+        589,
+        1619,
+        164
+      ],
+      "text": "Скоро настанет тот день",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_17",
+      "rect": [
+        2269,
+        258,
+        1633,
+        164
+      ],
+      "text": "Заряжаем друг друга",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_18",
+      "rect": [
+        2269,
+        1250,
+        1489,
+        164
+      ],
+      "text": "Плата за урок",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_19",
+      "rect": [
+        1,
+        845,
+        1599,
+        164
+      ],
+      "text": "У нас одинаковые!",
+      "style": "blue"
+    },
+    {
+      "file": "scenetitle",
+      "source": "text_en",
+      "icon": "tx_st_20",
+      "rect": [
+        2269,
+        424,
+        1640,
+        163
+      ],
+      "text": "Самые дорогие мгновения вдвоём",
+      "style": "blue"
+    },
+    {
+      "file": "main_telop2",
+      "source": "text_en",
+      "icon": "tx_day1",
+      "rect": [
+        496,
+        509,
+        469,
+        252
+      ],
+      "text": "День 1",
+      "style": "orange"
+    },
+    {
+      "file": "main_telop2",
+      "source": "text_en",
+      "icon": "tx_day2",
+      "rect": [
+        1,
+        509,
+        493,
+        252
+      ],
+      "text": "День 2",
+      "style": "orange"
+    },
+    {
+      "file": "main_telop2",
+      "source": "text_en",
+      "icon": "tx_day3",
+      "rect": [
+        1,
+        1,
+        500,
+        252
+      ],
+      "text": "День 3",
+      "style": "orange"
+    },
+    {
+      "file": "main_telop2",
+      "source": "text_en",
+      "icon": "tx_day4",
+      "rect": [
+        503,
+        1,
+        500,
+        252
+      ],
+      "text": "День 4",
+      "style": "orange"
+    },
+    {
+      "file": "main_telop2",
+      "source": "text_en",
+      "icon": "tx_day5",
+      "rect": [
+        1,
+        255,
+        500,
+        252
+      ],
+      "text": "День 5",
+      "style": "orange"
+    },
+    {
+      "file": "main_telop2",
+      "source": "text_en",
+      "icon": "tx_day6",
+      "rect": [
+        503,
+        255,
+        500,
+        252
+      ],
+      "text": "День 6",
+      "style": "orange"
+    },
+    {
+      "file": "emotion",
+      "source": "text_en#000",
+      "icon": "emo_futarodai",
+      "rect": [
+        1,
+        1,
+        428,
+        289
+      ],
+      "text": "Очки Футаро ↑↑",
+      "style": "orange"
+    },
+    {
+      "file": "emotion",
+      "source": "text_en#001",
+      "icon": "emo_futaro",
+      "rect": [
+        1,
+        1,
+        264,
+        272
+      ],
+      "text": "Очки Футаро ↑",
+      "style": "orange"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate01",
+      "rect": [
+        881,
+        953,
+        245,
+        34
+      ],
+      "text": "Аэропорт Нахи",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate02",
+      "rect": [
+        1253,
+        969,
+        245,
+        34
+      ],
+      "text": "Отель",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate03",
+      "rect": [
+        1717,
+        973,
+        245,
+        34
+      ],
+      "text": "Кокусай-дори",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate04",
+      "rect": [
+        1717,
+        937,
+        285,
+        34
+      ],
+      "text": "Американская деревня",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        239,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate05",
+      "rect": [
+        1,
+        985,
+        245,
+        34
+      ],
+      "text": "Парк выставки",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate06",
+      "rect": [
+        289,
+        989,
+        245,
+        34
+      ],
+      "text": "Парк замка Сюри",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate07",
+      "rect": [
+        881,
+        989,
+        245,
+        34
+      ],
+      "text": "Пляж Араха",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate08",
+      "rect": [
+        629,
+        993,
+        245,
+        34
+      ],
+      "text": "Пляж Сансет",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate09",
+      "rect": [
+        1,
+        949,
+        285,
+        34
+      ],
+      "text": "Музей Окинавы",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        239,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate10",
+      "rect": [
+        1253,
+        1005,
+        245,
+        34
+      ],
+      "text": "Терраса Умикадзи",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate11",
+      "rect": [
+        1717,
+        1009,
+        245,
+        34
+      ],
+      "text": "Остров Коури",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate12",
+      "rect": [
+        1,
+        1021,
+        245,
+        34
+      ],
+      "text": "Кафу-Банта",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate13",
+      "rect": [
+        289,
+        1025,
+        245,
+        34
+      ],
+      "text": "Мыс Мандзамо",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "plate14",
+      "rect": [
+        881,
+        1025,
+        245,
+        34
+      ],
+      "text": "Деревня стекла Рюкю",
+      "style": "plate",
+      "region": [
+        23,
+        4,
+        199,
+        26
+      ]
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_01",
+      "rect": [
+        1717,
+        765,
+        289,
+        47
+      ],
+      "text": "Аэропорт Нахи",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_02",
+      "rect": [
+        1873,
+        121,
+        114,
+        36
+      ],
+      "text": "Отель",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_03",
+      "rect": [
+        1717,
+        897,
+        273,
+        37
+      ],
+      "text": "Кокусай-дори",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_04",
+      "rect": [
+        1253,
+        829,
+        442,
+        47
+      ],
+      "text": "Американская деревня",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_05",
+      "rect": [
+        1,
+        901,
+        394,
+        46
+      ],
+      "text": "Парк океанической выставки",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_06",
+      "rect": [
+        629,
+        861,
+        435,
+        47
+      ],
+      "text": "Парк замка Сюри",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_07",
+      "rect": [
+        1717,
+        857,
+        279,
+        37
+      ],
+      "text": "Пляж Араха",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_08",
+      "rect": [
+        1717,
+        817,
+        304,
+        37
+      ],
+      "text": "Пляж Сансет",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_09",
+      "rect": [
+        1253,
+        765,
+        461,
+        59
+      ],
+      "text": "Музей Окинавы",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_10",
+      "rect": [
+        1253,
+        881,
+        425,
+        46
+      ],
+      "text": "Терраса Умикадзи",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_11",
+      "rect": [
+        1253,
+        929,
+        260,
+        37
+      ],
+      "text": "Остров Коури",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_12",
+      "rect": [
+        629,
+        953,
+        247,
+        36
+      ],
+      "text": "Кафу-Банта",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_13",
+      "rect": [
+        289,
+        949,
+        249,
+        35
+      ],
+      "text": "Мыс Мандзамо",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "pname_14",
+      "rect": [
+        629,
+        913,
+        464,
+        35
+      ],
+      "text": "Деревня стекла Рюкю",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn01",
+      "rect": [
+        1,
+        380,
+        319,
+        51
+      ],
+      "text": "Аэропорт Нахи",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn02",
+      "rect": [
+        322,
+        380,
+        124,
+        40
+      ],
+      "text": "Отель",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn03",
+      "rect": [
+        1,
+        731,
+        300,
+        41
+      ],
+      "text": "Кокусай-дори",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn04",
+      "rect": [
+        464,
+        1,
+        485,
+        51
+      ],
+      "text": "Американская деревня",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn05",
+      "rect": [
+        1,
+        62,
+        432,
+        51
+      ],
+      "text": "Парк океанической выставки",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn06",
+      "rect": [
+        464,
+        54,
+        478,
+        51
+      ],
+      "text": "Парк замка Сюри",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn07",
+      "rect": [
+        464,
+        710,
+        306,
+        41
+      ],
+      "text": "Пляж Араха",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn08",
+      "rect": [
+        464,
+        625,
+        334,
+        41
+      ],
+      "text": "Пляж Сансет",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn09",
+      "rect": [
+        1,
+        1,
+        461,
+        59
+      ],
+      "text": "Музей Окинавы",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn10",
+      "rect": [
+        464,
+        319,
+        467,
+        51
+      ],
+      "text": "Терраса Умикадзи",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn11",
+      "rect": [
+        464,
+        753,
+        285,
+        41
+      ],
+      "text": "Остров Коури",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn12",
+      "rect": [
+        751,
+        753,
+        271,
+        41
+      ],
+      "text": "Кафу-Банта",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn13",
+      "rect": [
+        464,
+        796,
+        272,
+        39
+      ],
+      "text": "Мыс Мандзамо",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn14",
+      "rect": [
+        464,
+        415,
+        486,
+        39
+      ],
+      "text": "Деревня стекла Рюкю",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn20",
+      "rect": [
+        1,
+        648,
+        335,
+        40
+      ],
+      "text": "Главная улица А",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn21",
+      "rect": [
+        464,
+        668,
+        335,
+        40
+      ],
+      "text": "Главная улица Б",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn22",
+      "rect": [
+        1,
+        774,
+        284,
+        41
+      ],
+      "text": "Переулок",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn23",
+      "rect": [
+        832,
+        539,
+        178,
+        51
+      ],
+      "text": "Магазин А",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn24",
+      "rect": [
+        832,
+        592,
+        178,
+        51
+      ],
+      "text": "Магазин Б",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn25",
+      "rect": [
+        1,
+        327,
+        358,
+        51
+      ],
+      "text": "Сувенирная лавка",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn26",
+      "rect": [
+        464,
+        213,
+        470,
+        51
+      ],
+      "text": "Площадь Американской деревни",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn27",
+      "rect": [
+        1,
+        168,
+        425,
+        51
+      ],
+      "text": "Торговая зона А",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn28",
+      "rect": [
+        1,
+        221,
+        425,
+        51
+      ],
+      "text": "Торговая зона Б",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn29",
+      "rect": [
+        1,
+        115,
+        426,
+        51
+      ],
+      "text": "Торговая зона В",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn30",
+      "rect": [
+        464,
+        499,
+        405,
+        38
+      ],
+      "text": "Рестораны",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn31",
+      "rect": [
+        464,
+        539,
+        366,
+        41
+      ],
+      "text": "Площадь у фонтана",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn32",
+      "rect": [
+        464,
+        107,
+        474,
+        51
+      ],
+      "text": "Шоу дельфинов",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn33",
+      "rect": [
+        464,
+        160,
+        472,
+        51
+      ],
+      "text": "Деревня Окинавы",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn34",
+      "rect": [
+        1,
+        690,
+        343,
+        39
+      ],
+      "text": "Центр «Мечта»",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn35",
+      "rect": [
+        464,
+        266,
+        468,
+        51
+      ],
+      "text": "Площадь парка",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn36",
+      "rect": [
+        1,
+        519,
+        367,
+        41
+      ],
+      "text": "Изумрудный пляж",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn37",
+      "rect": [
+        464,
+        582,
+        364,
+        41
+      ],
+      "text": "Пляж Араха А",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn38",
+      "rect": [
+        1,
+        605,
+        364,
+        41
+      ],
+      "text": "Пляж Араха Б",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn39",
+      "rect": [
+        1,
+        562,
+        365,
+        41
+      ],
+      "text": "Пляж Араха В",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn40",
+      "rect": [
+        1,
+        433,
+        392,
+        41
+      ],
+      "text": "Пляж Сансет А",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn41",
+      "rect": [
+        464,
+        456,
+        392,
+        41
+      ],
+      "text": "Пляж Сансет Б",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn42",
+      "rect": [
+        1,
+        476,
+        392,
+        41
+      ],
+      "text": "Пляж Сансет В",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn43",
+      "rect": [
+        464,
+        372,
+        470,
+        41
+      ],
+      "text": "Искусство и литература",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn44",
+      "rect": [
+        1,
+        274,
+        368,
+        51
+      ],
+      "text": "Биология",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "location_en",
+      "icon": "tx_mapn45",
+      "rect": [
+        936,
+        213,
+        87,
+        41
+      ],
+      "text": "Холл",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_01",
+      "rect": [
+        296,
+        976,
+        289,
+        47
+      ],
+      "text": "Аэропорт Нахи",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_02",
+      "rect": [
+        1869,
+        1,
+        114,
+        36
+      ],
+      "text": "Отель",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_03",
+      "rect": [
+        903,
+        1006,
+        273,
+        37
+      ],
+      "text": "Кокусай-дори",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_04",
+      "rect": [
+        622,
+        854,
+        442,
+        47
+      ],
+      "text": "Американская деревня",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_05",
+      "rect": [
+        622,
+        903,
+        394,
+        46
+      ],
+      "text": "Парк океанической выставки",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_06",
+      "rect": [
+        1,
+        890,
+        435,
+        47
+      ],
+      "text": "Парк замка Сюри",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_07",
+      "rect": [
+        622,
+        1006,
+        279,
+        37
+      ],
+      "text": "Пляж Араха",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_08",
+      "rect": [
+        1251,
+        993,
+        304,
+        37
+      ],
+      "text": "Пляж Сансет",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_09",
+      "rect": [
+        1251,
+        829,
+        461,
+        59
+      ],
+      "text": "Музей Окинавы",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_10",
+      "rect": [
+        1251,
+        890,
+        425,
+        46
+      ],
+      "text": "Терраса Умикадзи",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_11",
+      "rect": [
+        1714,
+        1007,
+        260,
+        37
+      ],
+      "text": "Остров Коури",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_12",
+      "rect": [
+        296,
+        1025,
+        247,
+        36
+      ],
+      "text": "Кафу-Банта",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_13",
+      "rect": [
+        1,
+        1031,
+        249,
+        35
+      ],
+      "text": "Мыс Мандзамо",
+      "style": "note"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "pname_14",
+      "rect": [
+        1,
+        939,
+        464,
+        35
+      ],
+      "text": "Деревня стекла Рюкю",
+      "style": "note"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "title_tx_map",
+      "rect": [
+        1873,
+        1,
+        167,
+        66
+      ],
+      "text": "Карта",
+      "style": "orange"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_00",
+      "rect": [
+        1797,
+        573,
+        222,
+        163
+      ],
+      "text": "Описание места",
+      "style": "orange"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_01",
+      "rect": [
+        1,
+        585,
+        622,
+        161
+      ],
+      "text": "Из Нахи можно улететь в другие\nгорода Японии и за границу.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_02",
+      "rect": [
+        629,
+        757,
+        614,
+        101
+      ],
+      "text": "Курортный отель совсем рядом\nс улицей Кокусай-дори.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_03",
+      "rect": [
+        641,
+        1,
+        609,
+        197
+      ],
+      "text": "Самая оживлённая улица Окинавы.\nМагазины здесь тянутся\nна 1,6 километра.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_04",
+      "rect": [
+        1,
+        1,
+        637,
+        197
+      ],
+      "text": "Местная молодёжь любит этот район\nза необычные магазины и красивые\nместа для фотографий.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_05",
+      "rect": [
+        1,
+        393,
+        623,
+        187
+      ],
+      "text": "Национальный парк на месте\nВсемирной выставки океана.\nЗдесь есть на что посмотреть.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_06",
+      "rect": [
+        629,
+        393,
+        551,
+        197
+      ],
+      "text": "В парке вокруг главного зала\nзамка Сюри сохранилось немало\nпамятников культуры.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_07",
+      "rect": [
+        1253,
+        397,
+        618,
+        171
+      ],
+      "text": "Просторный пляж в посёлке Тятан\nокруга Накагами.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_08",
+      "rect": [
+        1253,
+        573,
+        541,
+        187
+      ],
+      "text": "Городской пляж у Американской\nдеревни. Отсюда хорошо любоваться\nзакатом.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_09",
+      "rect": [
+        1253,
+        1,
+        616,
+        193
+      ],
+      "text": "В музее и галерее можно узнать\nо природе, истории, культуре\nи искусстве Окинавы.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_10",
+      "rect": [
+        629,
+        593,
+        574,
+        161
+      ],
+      "text": "Курорт на западном берегу\nострова Сэнага.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_11",
+      "rect": [
+        1,
+        201,
+        626,
+        187
+      ],
+      "text": "Небольшой остров на севере Окинавы.\nСюда можно доехать по мосту Коури.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_12",
+      "rect": [
+        629,
+        201,
+        619,
+        187
+      ],
+      "text": "На окинавском «кафу» значит\n«счастье», а «банта» значит «утёс».",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_13",
+      "rect": [
+        1253,
+        197,
+        599,
+        197
+      ],
+      "text": "Правитель Рюкю Сё Кэй восхищался\nэтим местом. По его словам, здесь\nуместятся десять тысяч человек.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_14",
+      "rect": [
+        1,
+        749,
+        611,
+        147
+      ],
+      "text": "В городе Итоман находится\nкрупнейшая в префектуре мастерская\nпо изготовлению стекла вручную.",
+      "style": "hint"
+    },
+    {
+      "file": "map",
+      "source": "text_en",
+      "icon": "tx_idou",
+      "rect": [
+        1873,
+        69,
+        139,
+        48
+      ],
+      "text": "Куда пойти",
+      "style": "blue"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "title_tx_idousentaku",
+      "rect": [
+        1251,
+        757,
+        641,
+        70
+      ],
+      "text": "Выбор места",
+      "style": "orange"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_00",
+      "rect": [
+        1794,
+        568,
+        222,
+        163
+      ],
+      "text": "Описание места",
+      "style": "orange"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_01",
+      "rect": [
+        622,
+        588,
+        622,
+        161
+      ],
+      "text": "Из Нахи можно улететь в другие\nгорода Японии и за границу.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_02",
+      "rect": [
+        622,
+        751,
+        614,
+        101
+      ],
+      "text": "Курортный отель совсем рядом\nс улицей Кокусай-дори.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_03",
+      "rect": [
+        640,
+        1,
+        609,
+        197
+      ],
+      "text": "Самая оживлённая улица Окинавы.\nМагазины здесь тянутся\nна 1,6 километра.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_04",
+      "rect": [
+        1,
+        1,
+        637,
+        197
+      ],
+      "text": "Местная молодёжь любит этот район\nза необычные магазины и красивые\nместа для фотографий.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_05",
+      "rect": [
+        1,
+        200,
+        623,
+        187
+      ],
+      "text": "Национальный парк на месте\nВсемирной выставки океана.\nЗдесь есть на что посмотреть.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_06",
+      "rect": [
+        622,
+        389,
+        551,
+        197
+      ],
+      "text": "В парке вокруг главного зала\nзамка Сюри сохранилось немало\nпамятников культуры.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_07",
+      "rect": [
+        1251,
+        395,
+        618,
+        171
+      ],
+      "text": "Просторный пляж в посёлке Тятан\nокруга Накагами.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_08",
+      "rect": [
+        1251,
+        568,
+        541,
+        187
+      ],
+      "text": "Городской пляж у Американской\nдеревни. Отсюда хорошо любоваться\nзакатом.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_09",
+      "rect": [
+        1251,
+        1,
+        616,
+        193
+      ],
+      "text": "В музее и галерее можно узнать\nо природе, истории, культуре\nи искусстве Окинавы.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_10",
+      "rect": [
+        1,
+        578,
+        574,
+        161
+      ],
+      "text": "Курорт на западном берегу\nострова Сэнага.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_11",
+      "rect": [
+        626,
+        200,
+        623,
+        187
+      ],
+      "text": "Небольшой остров на севере Окинавы.\nСюда можно доехать по мосту Коури.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_12",
+      "rect": [
+        1,
+        389,
+        619,
+        187
+      ],
+      "text": "На окинавском «кафу» значит\n«счастье», а «банта» значит «утёс».",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_13",
+      "rect": [
+        1251,
+        196,
+        599,
+        197
+      ],
+      "text": "Правитель Рюкю Сё Кэй восхищался\nэтим местом. По его словам, здесь\nуместятся десять тысяч человек.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_14",
+      "rect": [
+        1,
+        741,
+        611,
+        147
+      ],
+      "text": "В городе Итоман находится\nкрупнейшая в префектуре мастерская\nпо изготовлению стекла вручную.",
+      "style": "hint"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_idou",
+      "rect": [
+        1714,
+        894,
+        299,
+        56
+      ],
+      "text": "Куда пойти",
+      "style": "blue"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_name1",
+      "rect": [
+        1251,
+        938,
+        307,
+        53
+      ],
+      "text": "Итика Накано",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_name2",
+      "rect": [
+        1,
+        976,
+        293,
+        53
+      ],
+      "text": "Нино Накано",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_name3",
+      "rect": [
+        1714,
+        952,
+        294,
+        53
+      ],
+      "text": "Мику Накано",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_name4",
+      "rect": [
+        622,
+        951,
+        306,
+        53
+      ],
+      "text": "Ёцуба Накано",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_name5",
+      "rect": [
+        930,
+        951,
+        306,
+        53
+      ],
+      "text": "Ицуки Накано",
+      "style": "normal"
+    },
+    {
+      "file": "move",
+      "source": "text_en",
+      "icon": "tx_name6",
+      "rect": [
+        1714,
+        829,
+        298,
+        63
+      ],
+      "text": "Райха Уэсуги",
+      "style": "normal"
+    },
+    {
+      "file": "loading",
+      "source": "loading",
+      "icon": "nowloading",
+      "rect": [
+        691,
+        1083,
+        801,
+        65
+      ],
+      "text": "Загрузка...",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area01",
+      "rect": [
+        997,
+        1214,
+        572,
+        114
+      ],
+      "text": "Аэропорт Нахи",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area02",
+      "rect": [
+        1765,
+        468,
+        244,
+        98
+      ],
+      "text": "Отель",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area03",
+      "rect": [
+        997,
+        1728,
+        543,
+        98
+      ],
+      "text": "Кокусай-дори",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area04",
+      "rect": [
+        997,
+        235,
+        845,
+        115
+      ],
+      "text": "Американская деревня",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area05",
+      "rect": [
+        997,
+        468,
+        766,
+        114
+      ],
+      "text": "Парк океанической выставки",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area06",
+      "rect": [
+        997,
+        118,
+        847,
+        115
+      ],
+      "text": "Парк замка Сюри",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area07",
+      "rect": [
+        1,
+        1715,
+        552,
+        98
+      ],
+      "text": "Пляж Араха",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area08",
+      "rect": [
+        997,
+        1530,
+        597,
+        98
+      ],
+      "text": "Пляж Сансет",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area09",
+      "rect": [
+        997,
+        701,
+        853,
+        98
+      ],
+      "text": "Музей Окинавы",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area10",
+      "rect": [
+        1,
+        338,
+        844,
+        115
+      ],
+      "text": "Терраса Умикадзи",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area11",
+      "rect": [
+        1,
+        1815,
+        522,
+        98
+      ],
+      "text": "Остров Коури",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area12",
+      "rect": [
+        1542,
+        1728,
+        493,
+        98
+      ],
+      "text": "Кафу-Банта",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area13",
+      "rect": [
+        1513,
+        1828,
+        484,
+        96
+      ],
+      "text": "Мыс Мандзамо",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "area14",
+      "rect": [
+        1,
+        805,
+        857,
+        96
+      ],
+      "text": "Деревня стекла Рюкю",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo00",
+      "rect": [
+        1,
+        1617,
+        605,
+        96
+      ],
+      "text": "Главная улица А",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo01",
+      "rect": [
+        997,
+        1630,
+        603,
+        96
+      ],
+      "text": "Главная улица Б",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo02",
+      "rect": [
+        997,
+        1828,
+        514,
+        98
+      ],
+      "text": "Переулок",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo03",
+      "rect": [
+        1661,
+        901,
+        331,
+        114
+      ],
+      "text": "Магазин А",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo03b",
+      "rect": [
+        640,
+        903,
+        329,
+        114
+      ],
+      "text": "Магазин Б",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo04",
+      "rect": [
+        1,
+        903,
+        637,
+        114
+      ],
+      "text": "Сувенирная лавка",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo05",
+      "rect": [
+        997,
+        1,
+        848,
+        115
+      ],
+      "text": "Площадь Американской деревни",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo06",
+      "rect": [
+        1,
+        571,
+        751,
+        115
+      ],
+      "text": "Торговая зона А",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo07",
+      "rect": [
+        997,
+        584,
+        751,
+        115
+      ],
+      "text": "Торговая зона Б",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo07b",
+      "rect": [
+        1,
+        688,
+        751,
+        115
+      ],
+      "text": "Торговая зона В",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo08",
+      "rect": [
+        997,
+        1118,
+        722,
+        94
+      ],
+      "text": "Рестораны",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo09",
+      "rect": [
+        1,
+        1219,
+        657,
+        98
+      ],
+      "text": "Площадь у фонтана",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo10",
+      "rect": [
+        1,
+        455,
+        838,
+        114
+      ],
+      "text": "Шоу дельфинов",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo11",
+      "rect": [
+        1,
+        221,
+        846,
+        115
+      ],
+      "text": "Деревня Окинавы",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo12",
+      "rect": [
+        1,
+        1519,
+        613,
+        96
+      ],
+      "text": "Центр «Мечта»",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo13",
+      "rect": [
+        997,
+        352,
+        846,
+        114
+      ],
+      "text": "Площадь парка",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo14",
+      "rect": [
+        1,
+        1319,
+        655,
+        98
+      ],
+      "text": "Изумрудный пляж",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo15",
+      "rect": [
+        997,
+        1330,
+        650,
+        98
+      ],
+      "text": "Пляж Араха А",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo16",
+      "rect": [
+        997,
+        1430,
+        649,
+        98
+      ],
+      "text": "Пляж Араха Б",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo17",
+      "rect": [
+        1,
+        1419,
+        650,
+        98
+      ],
+      "text": "Пляж Араха В",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo18",
+      "rect": [
+        997,
+        1018,
+        695,
+        98
+      ],
+      "text": "Пляж Сансет А",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo19",
+      "rect": [
+        1,
+        1119,
+        693,
+        98
+      ],
+      "text": "Пляж Сансет Б",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo20",
+      "rect": [
+        1,
+        1019,
+        695,
+        98
+      ],
+      "text": "Пляж Сансет В",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo21",
+      "rect": [
+        997,
+        801,
+        846,
+        98
+      ],
+      "text": "Искусство и литература",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo22",
+      "rect": [
+        997,
+        901,
+        662,
+        115
+      ],
+      "text": "Биология",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "basyo23",
+      "rect": [
+        1847,
+        1,
+        182,
+        98
+      ],
+      "text": "Холл",
+      "style": "blue"
+    },
+    {
+      "file": "scenemove",
+      "source": "text_en",
+      "icon": "title_kokuhaku00",
+      "rect": [
+        1,
+        1,
+        994,
+        218
+      ],
+      "text": "Кому признаться?",
+      "style": "blue"
     }
   ]
 }
