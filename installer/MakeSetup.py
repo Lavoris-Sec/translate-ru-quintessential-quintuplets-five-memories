@@ -38,7 +38,7 @@ def main():
                 if set(rel.parts)&{'__pycache__','test','tests','site-packages','ensurepip','tkinter','idlelib','venv'}:continue
                 if f.is_file() and f.suffix in ('.pyd','.dll','.py','.txt') and not f.name.startswith(('_test','_tkinter')):
                     z.write(f,'runtime/'+rel.as_posix())
-        files=['scripts/Release.py','scripts/Portable.py','scripts/Apply-OkiSubtitles.py','scripts/rebuild/Patch-HummingFont.py','scripts/rebuild/Opening.py','scripts/rebuild/opening.json',
+        files=['scripts/Upgrade.py','scripts/Channels.py','updates/candidate.json','scripts/Release.py','scripts/Portable.py','scripts/Apply-OkiSubtitles.py','scripts/rebuild/Patch-HummingFont.py','scripts/rebuild/Opening.py','scripts/rebuild/opening.json',
                'docs/archive-hashes.json','requirements.txt','installer/NOTICE.txt']
         for d in ['scripts/graphics','translation']:
             files.extend(f.relative_to(ROOT).as_posix() for f in sorted((ROOT/d).rglob('*'))
@@ -48,8 +48,8 @@ def main():
     csc=Path(os.environ['WINDIR'])/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
     subprocess.run([csc,'/nologo','/target:winexe','/platform:x64','/optimize+','/codepage:65001',
                     '/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll',
-                    '/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/out:'+str(exe),
-                    '/resource:'+str(payload)+',payload.zip',HERE/'Setup.cs'],check=True,cwd=OUT)
+                    '/r:System.Web.Extensions.dll','/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/out:'+str(exe),
+                    '/resource:'+str(payload)+',payload.zip','/resource:'+str(ROOT/'updates/public.xml')+',public.xml','/resource:'+str(ROOT/'updates/candidate.json')+',candidate.json',HERE/'Feed.cs',HERE/'Setup.cs'],check=True,cwd=OUT)
     (OUT/(NAME+'.sha256')).write_text(digest(exe)+'  '+NAME+'\n','ascii')
     print(exe,digest(exe))
 if __name__=='__main__':main()

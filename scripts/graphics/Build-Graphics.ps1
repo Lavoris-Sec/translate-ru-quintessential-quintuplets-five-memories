@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][string]$Stock,[Parameter(Mandatory)][string]$FreeMote,[Parameter(Mandatory)][string]$Work,[string]$Python='python.exe')
+param([Parameter(Mandatory)][string]$Stock,[Parameter(Mandatory)][string]$FreeMote,[Parameter(Mandatory)][string]$Work,[string]$Python='python.exe',[switch]$MotionOnly)
 $ErrorActionPreference='Stop'
 $root=(Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
 $workRoot=[IO.Path]::GetFullPath((Join-Path $root 'work'))+'\'
@@ -44,6 +44,7 @@ for k in ('kokuhaku',):
 '@ | & $Python -B -
  if($LASTEXITCODE){throw 'Confession donor failed'}
  N $Python @('-B',(Join-Path $tools 'Build-MotionPair.py'),$stock,$FreeMote,$out,(Join-Path $w 'motion-verify-work'),(Join-Path $w 'motion-built'))
+ if($MotionOnly){return}
  N $Python @('-B',(Join-Path $root 'scripts\Apply-OkiSubtitles.py'),(Join-Path $m 'base\config\config'),(Join-Path $m 'edited\config\config'))
  foreach($i in 1..14){$n='oki{0:00}_subtitle.psb.m' -f $i;foreach($suffix in '.json','.resx.json'){[IO.File]::Copy((Join-Path $m ('edited\config\config\'+$n+$suffix)),(Join-Path $m ('final\config\config\'+$n+$suffix)),$false)};[IO.File]::Delete((Join-Path $m ('final\config\config\'+$n)))}
  & (Join-Path $u 'build.ps1') (Join-Path $m 'final') (Join-Path $w 'config-built') $FreeMote -Parts config

@@ -16,7 +16,7 @@ using System.Threading.Tasks;
 
 [assembly: AssemblyTitle("Five Memories • Русский перевод")]
 [assembly: AssemblyCompany("Lavoris-Sec")]
-[assembly: AssemblyVersion("0.9.0.0")]
+[assembly: AssemblyVersion("1.0.0.0")]
 
 class Setup : Form {
     const long GiB=1073741824L;
@@ -28,6 +28,47 @@ class Setup : Form {
     readonly Label state=new Label();
     readonly ProgressBar busy=new ProgressBar();
     bool running;
+    Feed remote;
+    readonly CheckBox beta=new CheckBox();
+    readonly Button details=new Button();
+    int requestNo;
+    string Installed(){
+        if(!IsGame(game.Text))return "";
+        try {
+            var dir=Path.GetFullPath(Path.Combine(game.Text,@"..\.."));
+            foreach(var b in Directory.GetDirectories(dir,"goto02-original-*").OrderByDescending(x=>x)){
+                if(!File.Exists(Path.Combine(b,"installed.json"))||File.Exists(Path.Combine(b,"restored.json")))continue;
+                var doc=new System.Web.Script.Serialization.JavaScriptSerializer().Deserialize<Dictionary<string,object>>(File.ReadAllText(Path.Combine(b,"prepared.json")));
+                var plan=(Dictionary<string,object>)doc["plan"];
+                return plan.ContainsKey("version")?new Version((string)plan["version"]).ToString():"ранняя";
+            }
+        } catch(Exception){}
+        return "";
+    }
+    async void RefreshChannel(){
+        int ticket=++requestNo;
+        bool preview=beta.Checked;
+        remote=null;
+        install.Enabled=details.Enabled=false;
+        state.Text="Проверяем обновления на GitHub…";
+        var local=Installed();
+        try{
+            var info=await Task.Run(()=>Feed.Fetch(preview));
+            if(ticket!=requestNo||IsDisposed)return;
+            remote=info;
+            state.Text=(preview?"Beta":"Stable")+" "+info.data.version+"  •  "+
+                (local==""?"Готово к установке":"Установлено "+local);
+            install.Text=local==""?"Установить перевод":local==info.data.version?"Проверить файлы":"Обновить перевод";
+            details.Enabled=true;
+        }catch(Exception e){
+            if(ticket!=requestNo||IsDisposed)return;
+            Append(e.Message);
+            state.Text=(e is InvalidDataException?e.Message:"Нет доступного выпуска. Встроенная версия "+Feed.Embedded().data.version+" доступна офлайн.");
+            install.Text="Встроенная версия";
+        }finally{
+            if(ticket==requestNo&&!IsDisposed&&!running)install.Enabled=true;
+        }
+    }
     static string Hash(string file) {
         using(var sha=SHA256.Create())
         using(var input=File.OpenRead(file))
@@ -96,7 +137,7 @@ class Setup : Form {
     static void Append(string line) {
         lock(Sync)File.AppendAllText(Log,line+Environment.NewLine,new UTF8Encoding(false));
     }
-    static void Run(string mode,string target,string parent,Action<string> progress) {
+    static void Run(string mode,string target,string parent,Action<string> progress,Feed feed=null) {
         if(!IsGame(target))throw new Exception("Выберите папку steamapps\\common\\goto02.");
         if(Process.GetProcessesByName("5toubun2_steam").Length!=0)throw new Exception("Закройте игру перед заменой файлов.");
         if(String.IsNullOrEmpty(parent)||!Directory.Exists(parent))throw new Exception("Выберите диск с достаточным местом для сборки.");
@@ -113,6 +154,7 @@ class Setup : Form {
             progress("Распаковываем компоненты установщика");
             using(var src=Assembly.GetExecutingAssembly().GetManifestResourceStream("payload.zip"))
             using(var zip=new ZipArchive(src,ZipArchiveMode.Read))zip.ExtractToDirectory(temp);
+            if(mode=="install" && feed!=null)feed.Prepare(temp,progress);
             var psi=new ProcessStartInfo(Path.Combine(temp,@"runtime\python.exe"),
                 "-B -u scripts\\Portable.py "+mode+" \""+target.TrimEnd('\\')+"\"");
             psi.WorkingDirectory=temp;
@@ -153,13 +195,13 @@ class Setup : Form {
             d.SelectedPath=box.Text;d.ShowNewFolderButton=box!=game;
             if(d.ShowDialog()==DialogResult.OK) {
                 box.Text=d.SelectedPath;
-                if(box==game)workspace.Text=AutoWork(game.Text,false);
+                if(box==game){workspace.Text=AutoWork(game.Text,false);RefreshChannel();}
             }
         }
     }
     Setup() {
         Text="Five Memories • Русский перевод";Font=new Font("Segoe UI",10);
-        StartPosition=FormStartPosition.CenterScreen;ClientSize=new Size(650,426);
+        StartPosition=FormStartPosition.CenterScreen;ClientSize=new Size(650,486);
         FormBorderStyle=FormBorderStyle.FixedDialog;MaximizeBox=false;AutoScaleMode=AutoScaleMode.Dpi;
         BackColor=Color.White;
         Add(new Label{Font=new Font("Segoe UI",18,FontStyle.Bold)},"Five Memories Spent With You",24,18,600,42);
@@ -171,10 +213,15 @@ class Setup : Form {
         game.ReadOnly=workspace.ReadOnly=true;
         find.Click+=(s,e)=>SelectPath(game);browse.Click+=(s,e)=>SelectPath(workspace);
         Add(state,game.Text==""?"Игра не найдена. Нажмите «Обзор…».":"SHA-256 проверен. Резервная копия останется в steamapps.",27,250,592,46);
-        Add(busy,"",28,301,593,9);
-        Add(install,"Установить перевод",27,331,265,46);Add(restore,"Вернуть оригиналы",308,331,215,46);
+        Add(beta,"Канал Beta",27,294,168,28);Add(details,"Что изменилось?",405,291,218,32);
+        details.Enabled=false;install.Enabled=false;
+        beta.CheckedChanged+=(s,e)=>RefreshChannel();
+        details.Click+=(s,e)=>{if(remote!=null)MessageBox.Show(this,remote.data.notes,"Версия "+remote.data.version);};
+        Shown+=(s,e)=>RefreshChannel();
+        Add(busy,"",28,353,593,9);
+        Add(install,"Установить перевод",27,383,265,46);Add(restore,"Вернуть оригиналы",308,383,215,46);
         install.BackColor=Color.FromArgb(72,52,146);install.ForeColor=Color.White;install.FlatStyle=FlatStyle.Flat;
-        Add(new Label(),"Перед установкой закройте игру. Сохранения не меняются.",26,389,610,26);
+        Add(new Label(),"Перед установкой закройте игру. Сохранения не меняются.",26,441,610,26);
         install.Click+=(s,e)=>Start(false);restore.Click+=(s,e)=>Start(true);
         FormClosing+=(s,e)=>{if(running)e.Cancel=true;};
     }
@@ -183,16 +230,21 @@ class Setup : Form {
         string target=game.Text,parent=workspace.Text;
         if(!IsGame(target)){MessageBox.Show("Укажите папку игры через «Обзор…».");return;}
         if(undo)parent=AutoWork(target,true);
-        if(MessageBox.Show((undo?"Вернуть оригиналы":"Установить перевод")+" в папку\n"+target+"?",Text,MessageBoxButtons.YesNo)!=DialogResult.Yes)return;
-        running=true;busy.Style=ProgressBarStyle.Marquee;
+        Feed selected=undo?null:remote;
+        string changes=selected==null?"":"Версия "+selected.data.version+"\n"+selected.data.notes+"\n\n";
+        Version previous;
+        if(selected!=null && Version.TryParse(Installed(),out previous) && previous>new Version(selected.data.version))
+            changes="Возврат с версии "+previous+" на более раннюю.\n"+changes;
+        if(MessageBox.Show(changes+(undo?"Вернуть оригиналы":"Установить перевод")+" в папку\n"+target+"?",Text,MessageBoxButtons.YesNo)!=DialogResult.Yes)return;
+        running=true;++requestNo;beta.Enabled=details.Enabled=false;busy.Style=ProgressBarStyle.Marquee;
         install.Enabled=restore.Enabled=find.Enabled=browse.Enabled=false;
         try{
             await Task.Run(()=>Run(undo?"restore":"install",target,parent,
-                msg=>BeginInvoke((Action)(()=>state.Text=msg))));
+                msg=>BeginInvoke((Action)(()=>state.Text=msg)),selected));
             state.Text=undo?"Оригиналы восстановлены.":"Перевод установлен. Запустите игру через Steam на английском языке.";
             MessageBox.Show(this,state.Text,Text);
         }catch(Exception e){state.Text="Операция не завершена.";MessageBox.Show(this,e.Message,Text,MessageBoxButtons.OK,MessageBoxIcon.Error);}
-        finally{running=false;install.Enabled=restore.Enabled=find.Enabled=browse.Enabled=true;busy.Style=ProgressBarStyle.Blocks;}
+        finally{running=false;beta.Enabled=restore.Enabled=find.Enabled=browse.Enabled=true;busy.Style=ProgressBarStyle.Blocks;RefreshChannel();}
     }
     [STAThread] static int Main(string[] args) {
         bool test=args.Length>0;
@@ -200,7 +252,17 @@ class Setup : Form {
         try {
             Check();
             if(test){
+                if(args.Length==1 && args[0]=="--check-beta"){
+                    var temp=Directory.CreateDirectory(Path.Combine(Path.GetTempPath(),"QQ-check-"+Guid.NewGuid().ToString("N")));
+                    try{
+                        var feed=Feed.Fetch(true);
+                        feed.Prepare(temp.FullName,Console.WriteLine,true);
+                        Console.WriteLine("Verified Beta "+feed.data.version);
+                    }finally{temp.Delete(true);}
+                    return 0;
+                }
                 if(args.Length==1 && args[0]=="--check"){
+                    Console.WriteLine(Feed.Embedded().data.version);
                     var game=Discover();Console.WriteLine(game);Console.WriteLine(AutoWork(game,false));return IsGame(game)?0:2;
                 }
                 if(args.Length!=2||args[0]!="--fixture")return 2;

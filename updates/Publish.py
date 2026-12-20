@@ -51,7 +51,7 @@ def main():
     parser.add_argument('--initialize',action='store_true')
     parser.add_argument('--feed',type=Path)
     opt=parser.parse_args()
-    packets=check()
+    packets={} if opt.action in ("stable","rollback") else check()
     hashes={k:sha(v) for k,v in packets.items()}
     if opt.action=='check':return
     if opt.action=='sign':

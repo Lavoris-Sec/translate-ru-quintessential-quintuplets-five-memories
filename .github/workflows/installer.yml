@@ -1,0 +1,50 @@
+name: Сборка установщика
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/installer.yml']
+permissions:
+  contents: read
+jobs:
+  setup:
+    runs-on: windows-2022
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11.9'
+          architecture: x64
+      - name: Проверить версию и подготовить инструменты
+        shell: pwsh
+        env:
+          PYTHONUTF8: '1'
+        run: |
+          $ErrorActionPreference='Stop'
+          python -B updates/Publish.py beta --feed (New-Item -ItemType Directory build-check).FullName
+          if ($LASTEXITCODE) {throw 'Нужен подписанный выпуск, совпадающий с исходниками.'}
+          $tools=New-Item -ItemType Directory build-input
+          Invoke-WebRequest 'https://github.com/UlyssesWu/FreeMote/releases/download/v4.9.0/Ulysses-FreeMoteToolkit-v4.9.0.zip' -OutFile build-input/freemote.zip
+          Invoke-WebRequest 'https://github.com/PowerShell/PowerShell/releases/download/v7.7.0/PowerShell-7.7.0-win-x64.zip' -OutFile build-input/ps.zip
+          foreach($row in Get-Content installer/wheels.sha256){
+            $hash,$file=$row -split '\s+'
+            $name,$version=$file.Split('-')[0..1]
+            $entry=(Invoke-RestMethod "https://pypi.org/pypi/$name/$version/json").urls | Where-Object filename -eq $file
+            if ($entry.digests.sha256 -ne $hash){throw $file}
+            Invoke-WebRequest $entry.url -OutFile (Join-Path $tools.FullName $file)
+          }
+          python -B installer/MakeSetup.py --powershell build-input/ps.zip --freemote build-input/freemote.zip --wheels build-input
+          if ($LASTEXITCODE) {throw 'Ошибка упаковки'}
+          $exe=Get-Item build/portable/QQ-FiveMemories-RU-Setup.exe
+          if ((Get-FileHash $exe.FullName).Hash -ne (Get-Content "$($exe.FullName).sha256").Substring(0,64)){throw 'SHA-256'}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: QQ-FiveMemories-RU
+          retention-days: 7
+          if-no-files-found: error
+          path: |
+            build/portable/QQ-FiveMemories-RU-Setup.exe
+            build/portable/QQ-FiveMemories-RU-Setup.exe.sha256

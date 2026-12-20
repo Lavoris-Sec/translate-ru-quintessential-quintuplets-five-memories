@@ -1,16 +1,17 @@
-"""Offline installer backend. No network, no changes to system PATH."""
-import json, os, sys, subprocess, re
+"""Local rebuild backend. Signed data is checked by the launcher before use."""
+import shutil, json, os, sys, subprocess, re
 from pathlib import Path
 import Release as r
 
 ROOT=r.ROOT
 TOOLS=ROOT/'tools/FreeMote'
+PWSH=ROOT/'tools/ps/pwsh.exe'
 WORK=ROOT/'work/build'
 EXPECTED=r.read(ROOT/'docs/archive-hashes.json')
 def note(text):
     print('>> '+text,flush=True)
 
-def scenario(stock):
+def scenario(stock,reference=True):
     note('Распаковка сценариев')
     src=WORK/'scenario-input'
     raw=src/'scenario'
@@ -81,34 +82,96 @@ def scenario(stock):
     subprocess.run([sys.executable,'-B',ROOT/'scripts/rebuild/Opening.py',base],check=True)
     built=WORK/'scenario-built'
     note('Упаковка и сверка сценарного архива')
-    subprocess.run([ROOT/'tools/ps/pwsh.exe','-NoProfile','-File',ROOT/'scripts/graphics/motion/build.ps1',
+    subprocess.run([PWSH,'-NoProfile','-File',ROOT/'scripts/graphics/motion/build.ps1',
                     src,built,TOOLS,'-Parts','scenario'],check=True)
+    if not reference:return
     for name in ('scenario_body.bin','scenario_info.psb.m'):
         r.OPS['match'](built/name,EXPECTED['after'][name])
 
+def partial(stock,parts,reference=True):
+    """Reuse only pristine inputs. No archive from the network is ever installed."""
+    ps=[PWSH,'-NoProfile','-File']
+    gfx=ROOT/'scripts/graphics'
+    py=[sys.executable,'-B']
+    def run(*cmd):subprocess.run(cmd,check=True)
+    if 'motion' in parts:
+        note('Пересобираем интерфейс')
+        run(*ps,gfx/'Build-Graphics.ps1','-Stock',stock,'-FreeMote',TOOLS,'-Work',WORK,'-Python',sys.executable,'-MotionOnly')
+        run(*py,gfx/'motion/Verify-Graphics.py',WORK,TOOLS,WORK/'motion-built')
+    else:WORK.mkdir(parents=True)
+    if 'scenario' in parts:scenario(stock,reference)
+    if 'config' in parts:
+        note('Пересобираем системные сообщения и субтитры')
+        base=WORK/'cfg/config'
+        base.mkdir(parents=True)
+        run(TOOLS/'PsbDecompile.exe','info-psb','-k','523aad2de7132','-l','131','-o',base,stock/'config_info.psb.m','-a')
+        src=base/'config'
+        dest=WORK/'cfg-edited/config'
+        shutil.copytree(base,dest)
+        text=dest/'config/text.psb.m.json'
+        doc=r.read(text)
+        def tags(t):return sorted(re.findall(r'%+C|%s|\$\{\w+\}',t))
+        for k,v in r.read(gfx/'motion/config.json').items():
+            r.check(v and tags(v)==tags(doc[k][1]),k)
+            doc[k][1]=v
+        text.write_text(json.dumps(doc,ensure_ascii=False),'utf8')
+        run(*py,ROOT/'scripts/Apply-OkiSubtitles.py',src,dest/'config')
+        # Match the full build: reuse every unaffected packed member verbatim.
+        mixed=WORK/'cfg-packed/config'
+        mixed.mkdir(parents=True)
+        run(TOOLS/'PsbDecompile.exe','info-psb','-k','523aad2de7132','-l','131','-o',mixed,stock/'config_info.psb.m')
+        for key in ['text']+[f'oki{i:02}_subtitle' for i in range(1,15)]:
+            file=key+'.psb.m'
+            for ext in ('.json','.resx.json'):
+                shutil.copyfile(dest/'config'/(file+ext),mixed/'config'/(file+ext))
+            (mixed/'config'/file).unlink()
+        run(*ps,gfx/'motion/build.ps1',mixed.parent,WORK/'config-built',TOOLS,'-Parts','config')
+    if 'image' in parts:
+        note('Пересобираем руководство и иллюстрации')
+        run(*py,gfx/'image/patch_image.py',stock,WORK/'image-built',TOOLS,gfx/'image/recipe','--scratch',WORK)
+    if 'font' in parts:
+        run(*py,ROOT/'scripts/rebuild/Patch-HummingFont.py',stock,TOOLS,WORK/'font-built')
+    return {p:WORK/(p+'-built') for p in parts}
+
 def main():
+    import Upgrade,Channels
     mode,location=sys.argv[1:]
     game=Path(location)
     target=r.OPS['game'](game)
     r.OPS['closed']()
+    backup,record=Upgrade.active(target)
+    if backup:Upgrade.recover(target,backup)
     if mode=='restore':
-        for b in sorted(game.parent.parent.glob('goto02-original-*'),reverse=True):
-            if (b/'restored.json').exists() or not (b/'prepared.json').is_file():continue
-            record=r.read(b/'prepared.json')
-            if record.get('target','').casefold()==str(target).casefold() and record.get('plan',{}).get('before')==r.STOCK:
-                note('Возвращаем оригиналы из '+str(b))
-                r.apply('restore',game,b)
-                return
-        raise ValueError('Не найден резерв этой установки в steamapps.')
+        r.check(backup,'Не найден резерв этой установки в steamapps.')
+        note('Возвращаем оригиналы из '+str(backup))
+        r.apply('restore',game,backup)
+        return
     r.check(mode=='install','Режим')
-    note('Сверяем исходные файлы Steam')
+    folder=ROOT/'incoming'
+    if folder.exists():
+        data=Channels.apply(folder)
+        EXPECTED['after']=data['after']
+    else:
+        import base64
+        data=json.loads(base64.b64decode(r.read(ROOT/'updates/candidate.json')['payload']))
+    plan=dict(EXPECTED,version=data['version'])
+    note('Сверяем файлы Steam')
     live={n:r.OPS['digest'](target/n) for n in r.NAMES}
     if live==EXPECTED['after']:
         note('Эта версия перевода уже установлена.')
         return
-    r.check(live==r.STOCK,'Файлы отличаются от оригинала. Сначала верните исходную версию игры.')
+    if live!=r.STOCK:
+        r.check(backup and live==record['plan']['after'],'Нужна исходная копия или резерв предыдущей установки. Файлы не заменены.')
+        r.check(folder.exists(),'Нет подтверждённого сетевого обновления. Установленный перевод сохранён.')
+        for n in r.NAMES:r.OPS['match'](backup/n,r.STOCK[n])
+        parts={n.split('_')[0] for n,h in live.items() if h!=EXPECTED['after'][n]}
+        note('Обновляем компоненты: '+', '.join(sorted(parts)))
+        outputs=partial(backup,parts)
+        Upgrade.commit(target,backup,record,plan,outputs)
+        note('Обновление установлено. Оригиналы сохранены.')
+        return
     note('Создаём интерфейс и текстуры')
-    subprocess.run([ROOT/'tools/ps/pwsh.exe','-NoProfile','-File',ROOT/'scripts/graphics/Build-Graphics.ps1',
+    subprocess.run([PWSH,'-NoProfile','-File',ROOT/'scripts/graphics/Build-Graphics.ps1',
                     '-Stock',target,'-FreeMote',TOOLS,'-Work',WORK,'-Python',sys.executable],check=True)
     note('Проверяем 413 надписей')
     subprocess.run([sys.executable,'-B',ROOT/'scripts/graphics/motion/Verify-Graphics.py',
@@ -118,6 +181,7 @@ def main():
     release=r.seal(WORK)
     r.check(r.read(release/'release-manifest.json')==EXPECTED,'Сборка отличается от проверенной. Файлы игры не заменены.')
     note('Сохраняем оригиналы и устанавливаем перевод')
+    (release/'release-manifest.json').write_bytes(Channels.encode(plan))
     r.install(game,release)
     note('Перевод установлен. Выберите английский язык игры в Steam.')
 
