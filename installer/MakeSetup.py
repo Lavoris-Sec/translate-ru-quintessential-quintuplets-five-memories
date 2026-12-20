@@ -46,10 +46,10 @@ def main():
         for f in files:z.write(ROOT/f,f)
     exe=OUT/NAME
     csc=Path(os.environ['WINDIR'])/'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
-    subprocess.run([csc,'/nologo','/target:winexe','/platform:x64','/optimize+','/codepage:65001',
+    subprocess.run([csc,'/nologo','/target:winexe','/win32icon:'+str(HERE/'fish.ico'),'/platform:x64','/optimize+','/codepage:65001',
                     '/r:System.IO.Compression.dll','/r:System.IO.Compression.FileSystem.dll',
                     '/r:System.Web.Extensions.dll','/r:System.Windows.Forms.dll','/r:System.Drawing.dll','/out:'+str(exe),
-                    '/resource:'+str(payload)+',payload.zip','/resource:'+str(ROOT/'updates/public.xml')+',public.xml','/resource:'+str(ROOT/'updates/candidate.json')+',candidate.json',HERE/'Feed.cs',HERE/'Setup.cs'],check=True,cwd=OUT)
+                    '/resource:'+str(payload)+',payload.zip','/resource:'+str(ROOT/'updates/public.xml')+',public.xml','/resource:'+str(ROOT/'updates/candidate.json')+',candidate.json',HERE/'InstallerWindow.cs',HERE/'Feed.cs',HERE/'Setup.cs'],check=True,cwd=OUT)
     (OUT/(NAME+'.sha256')).write_text(digest(exe)+'  '+NAME+'\n','ascii')
     print(exe,digest(exe))
 if __name__=='__main__':main()

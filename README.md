@@ -1,6 +1,8 @@
 # Русификатор The Quintessential Quintuplets: Five Memories Spent With You
 
-**[Скачать установщик v1.0.0 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.0/QQ-FiveMemories-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.0/QQ-FiveMemories-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/tag/v1.0.0)
+**[Скачать установщик v1.0.1 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.1/QQ-FiveMemories-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.1/QQ-FiveMemories-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/tag/v1.0.1)
+
+Версия установщика **v1.0.1**, встроенного перевода **1.0.0**. Кнопка **Журналы** открывает папку с отчётами.
 
 Скачайте **оба файла** и оставьте их в одной папке. При каждом запуске `QQ-FiveMemories-RU-Setup.exe` сверяет свою контрольную сумму с соседним файлом `.exe.sha256`. Если браузер добавил к нему `.txt`, уберите это расширение. Архив Source code для установки не нужен.
 
@@ -13,7 +15,7 @@
 
 1. Закройте игру и запустите `QQ-FiveMemories-RU-Setup.exe`.
 2. Установщик найдёт игру в библиотеках Steam и подберёт рабочую папку с учётом свободного места. Если пути верны, ничего менять не нужно. Через **Обзор** можно указать папку `goto02` с файлом `5toubun2_steam.exe`, через **Изменить** выбрать другой диск для сборки.
-3. Если доступны обновления Stable, нажмите **Установить перевод**. Если видите «Нет доступного выпуска», нажмите **Встроенная версия**. В EXE уже есть перевод 1.0.0, включать Beta для его установки не нужно.
+3. Нажмите **Установить перевод** и подтвердите выбор. Без интернета можно установить встроенную версию.
 4. Дождитесь окончания сборки и проверки архивов. До этого не открывайте игру и не запускайте проверку файлов Steam.
 5. Выберите английский язык игры в Steam и запустите её.
 
@@ -25,7 +27,9 @@
 2. Когда канал доступен, сравните установленную и предложенную версии. Нажмите **Что изменилось?**, чтобы прочитать описание.
 3. Нажмите **Обновить перевод** и подтвердите установку. Установщик сам скачает данные, проверит цифровую подпись списка обновлений и SHA-256 пакетов. Пересобираются только изменённые компоненты. Если версии совпадают, можно нажать **Проверить файлы**.
 
-По умолчанию выбран **Stable**. Флажок **Канал Beta** открывает тестовые обновления. Для Five Memories версия 1.0.0 опубликована в Releases и доступна в Beta. Пока сетевой канал Stable не настроен, для обычной установки используйте встроенную версию. Если обновится сам установщик и старая версия перестанет поддерживать формат пакетов, скачайте новую пару EXE и SHA-256 из [Releases](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases).
+По умолчанию выбран **Stable**. Флажок **Канал Beta** открывает тестовые обновления. Если обновится сам установщик и старая версия перестанет поддерживать формат пакетов, скачайте новую пару EXE и SHA-256 из [Releases](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases).
+
+Кнопка **Test • Диагностика** проверяет сборку Steam, свободное место и файлы игры. При наличии резерва она сверяет контрольные суммы игры и оригиналов без изменения архивов.
 
 ## Как вернуть оригиналы
 

@@ -18,55 +18,135 @@ using System.Threading.Tasks;
 [assembly: AssemblyCompany("Lavoris-Sec")]
 [assembly: AssemblyVersion("1.0.0.0")]
 
-class Setup : Form {
+class Setup : InstallerWindow {
     const long GiB=1073741824L;
     static readonly string Exe=Assembly.GetExecutingAssembly().Location;
     static string Log;
     static readonly object Sync=new object();
-    readonly TextBox game=new TextBox(), workspace=new TextBox();
-    readonly Button install=new Button(), restore=new Button(), find=new Button(), browse=new Button();
-    readonly Label state=new Label();
-    readonly ProgressBar busy=new ProgressBar();
     bool running;
     Feed remote;
-    readonly CheckBox beta=new CheckBox();
-    readonly Button details=new Button();
-    int requestNo;
+    class Plan {
+        public Dictionary<string,string> before {get;set;}
+        public Dictionary<string,string> after {get;set;}
+        public string version {get;set;}
+    }
+    class Manifest {
+        public string target {get;set;}
+        public Plan plan {get;set;}
+    }
+    static Plan Lookup(string path,out string backup) {
+        backup=null;
+        if(!IsGame(path))return null;
+        string root=Path.GetFullPath(Path.Combine(path,@"..\.."));
+        foreach(var dir in Directory.GetDirectories(root,"goto02-original-*").OrderByDescending(x=>x)){
+            if(!File.Exists(Path.Combine(dir,"installed.json"))||File.Exists(Path.Combine(dir,"restored.json")))continue;
+            var doc=new System.Web.Script.Serialization.JavaScriptSerializer().Deserialize<Manifest>(
+                File.ReadAllText(Path.Combine(dir,"prepared.json")));
+            if(!String.Equals(doc.target,Path.Combine(path,"windata"),StringComparison.OrdinalIgnoreCase))continue;
+            backup=dir;
+            return doc.plan;
+        }
+        return null;
+    }
     string Installed(){
-        if(!IsGame(game.Text))return "";
-        try {
-            var dir=Path.GetFullPath(Path.Combine(game.Text,@"..\.."));
-            foreach(var b in Directory.GetDirectories(dir,"goto02-original-*").OrderByDescending(x=>x)){
-                if(!File.Exists(Path.Combine(b,"installed.json"))||File.Exists(Path.Combine(b,"restored.json")))continue;
-                var doc=new System.Web.Script.Serialization.JavaScriptSerializer().Deserialize<Dictionary<string,object>>(File.ReadAllText(Path.Combine(b,"prepared.json")));
-                var plan=(Dictionary<string,object>)doc["plan"];
-                return plan.ContainsKey("version")?new Version((string)plan["version"]).ToString():"ранняя";
+        try{
+            string backup;
+            var plan=Lookup(game.Text,out backup);
+            return plan==null?"":plan.version??"ранняя";
+        }catch(Exception e){Append(e.Message);return "не определено";}
+    }
+    static string VerifyFiles(string path,Action<string> progress) {
+        if(!IsGame(path))throw new Exception("Выберите папку игры через «Обзор...».");
+        string backup;
+        var plan=Lookup(path,out backup);
+        var errors=new List<string>();
+        int count=0;
+        foreach(var stem in new[]{"scenario","config","font","motion","image"})
+        foreach(var suffix in new[]{"_info.psb.m","_body.bin"}){
+            string name=stem+suffix;
+            foreach(bool original in new[]{false,true}){
+                if(original && plan==null)continue;
+                var file=Path.Combine(original?backup:Path.Combine(path,"windata"),name);
+                progress((original?"Оригиналы":"Игра")+"  •  "+(++count)+" из "+(plan==null?10:20)+"  •  "+name);
+                try {
+                    if(!File.Exists(file)||new FileInfo(file).Length==0)errors.Add("Нет файла или он пуст: "+file);
+                    else if(plan!=null){
+                        string key;
+                        if(!(original?plan.before:plan.after).TryGetValue(name,out key)||
+                           !String.Equals(Hash(file),key,StringComparison.OrdinalIgnoreCase))errors.Add("SHA-256 не совпадает: "+file);
+                    }
+                }catch(IOException e){errors.Add(e.Message);}
             }
-        } catch(Exception){}
-        return "";
+        }
+        if(errors.Count!=0)throw new IOException(String.Join(Environment.NewLine,errors));
+        return plan==null?"Найдены все 10 файлов. Без резерва проверено только наличие и размер.":
+            "Все 10 файлов игры и 10 резервных копий совпадают с контрольными суммами.";
+    }
+    static string Diagnose(string path,string parent){
+        var report=new List<string>();
+        var manifest=File.ReadAllText(Path.GetFullPath(Path.Combine(path,@"..\..\appmanifest_2507620.acf")));
+        var build=Regex.Match(manifest,"\"buildid\"\\s+\"(\\d+)\"",RegexOptions.IgnoreCase).Groups[1].Value;
+        report.Add(build=="13840887"?"Сборка Steam 13840887 подходит.":"Проверьте сборку Steam. Нужна 13840887, найдена "+build+".");
+        report.Add(Process.GetProcessesByName("5toubun2_steam").Length==0?"Игра закрыта.":"Перед установкой закройте игру.");
+        if(!Directory.Exists(parent))report.Add("Рабочая папка не найдена.");
+        else{
+            var dest=new DriveInfo(Path.GetPathRoot(path));
+            var scratch=new DriveInfo(Path.GetPathRoot(parent));
+            report.Add(dest.AvailableFreeSpace>=6*GiB && scratch.AvailableFreeSpace>=(dest.Name==scratch.Name?32:26)*GiB?
+                "Места для сборки достаточно.":"Недостаточно места для сборки.");
+        }
+        return String.Join(Environment.NewLine,report);
+    }
+    async void TestFiles(bool full){
+        if(running)return;
+        string path=game.Text,parent=workspace.Text;
+        bool allowed=install.Enabled;
+        running=true;Working(true);
+        hint.Text="Сверяем файлы без запуска игры и замены архивов.";
+        try {
+            string result=await Task.Run(()=>VerifyFiles(path,msg=>BeginInvoke((Action)(()=>state.Text=msg))));
+            hint.Text=result;
+            if(full)result+=Environment.NewLine+Diagnose(path,parent);
+            Append(result);
+            if(full)MessageBox.Show(this,result,"Диагностика",MessageBoxButtons.OK,MessageBoxIcon.Information);
+        }catch(Exception e){
+            Append(e.ToString());hint.Text="Проверка не пройдена. Подробности в журнале.";
+            MessageBox.Show(this,e.Message,Text,MessageBoxButtons.OK,MessageBoxIcon.Error);
+        }finally{state.Text=Summary();running=false;Working(false);install.Enabled=allowed;}
+    }
+    bool embedded;
+    string Summary(){
+        string local=Installed();
+        return (embedded?"Встроенная версия":beta.Checked?"Beta":"Stable")+" "+remote.data.version+"  •  "+
+            (!IsGame(game.Text)?"Укажите папку игры":local==""?"Установка не найдена":"Установлено "+local);
     }
     async void RefreshChannel(){
-        int ticket=++requestNo;
+        if(running)return;
+        running=true;Working(true);
         bool preview=beta.Checked;
-        remote=null;
-        install.Enabled=details.Enabled=false;
-        state.Text="Проверяем обновления на GitHub…";
-        var local=Installed();
+        state.Text="Проверяем обновления на GitHub...";
+        hint.Text="";
         try{
-            var info=await Task.Run(()=>Feed.Fetch(preview));
-            if(ticket!=requestNo||IsDisposed)return;
-            remote=info;
-            state.Text=(preview?"Beta":"Stable")+" "+info.data.version+"  •  "+
-                (local==""?"Готово к установке":"Установлено "+local);
-            install.Text=local==""?"Установить перевод":local==info.data.version?"Проверить файлы":"Обновить перевод";
-            details.Enabled=true;
+            remote=await Task.Run(()=>Feed.Fetch(preview));
+            embedded=false;
+            hint.Text="Подпись проверена. Перед установкой закройте игру.";
         }catch(Exception e){
-            if(ticket!=requestNo||IsDisposed)return;
-            Append(e.Message);
-            state.Text=(e is InvalidDataException?e.Message:"Нет доступного выпуска. Встроенная версия "+Feed.Embedded().data.version+" доступна офлайн.");
-            install.Text="Встроенная версия";
-        }finally{
-            if(ticket==requestNo&&!IsDisposed&&!running)install.Enabled=true;
+            Append(e.ToString());
+            embedded=true;
+            remote=Feed.Embedded();
+            var web=e as System.Net.WebException;
+            var response=web==null?null:web.Response as System.Net.HttpWebResponse;
+            hint.Text=response!=null && response.StatusCode==System.Net.HttpStatusCode.NotFound?
+                "Выпуск "+(preview?"Beta":"Stable")+" не найден. Доступна встроенная версия.":
+                e is InvalidDataException?e.Message:"Канал недоступен. Можно использовать встроенную версию.";
+        }finally{running=false;Working(false);}
+        state.Text=Summary();
+        var local=Installed();
+        install.Text=local==""?"Установить перевод":local==remote.data.version?"Проверить файлы":"Обновить перевод";
+        Version v;
+        if(embedded && Version.TryParse(local,out v) && v>new Version(remote.data.version)){
+            install.Enabled=false;
+            hint.Text="Установленная версия новее встроенной. Проверьте подключение.";
         }
     }
     static string Hash(string file) {
@@ -186,9 +266,6 @@ class Setup : Form {
             try{Directory.Delete(temp,true);}catch(Exception ex){Append("Очистите временную папку "+temp+" "+ex.Message);}
         }
     }
-    void Add(Control c,string text,int x,int y,int w,int h) {
-        c.Text=text;c.SetBounds(x,y,w,h);Controls.Add(c);
-    }
     void SelectPath(TextBox box) {
         using(var d=new FolderBrowserDialog()){
             d.Description=box==game?"Укажите каталог goto02":"Укажите папку для временных файлов";
@@ -199,30 +276,26 @@ class Setup : Form {
             }
         }
     }
-    Setup() {
-        Text="Five Memories • Русский перевод";Font=new Font("Segoe UI",10);
-        StartPosition=FormStartPosition.CenterScreen;ClientSize=new Size(650,486);
-        FormBorderStyle=FormBorderStyle.FixedDialog;MaximizeBox=false;AutoScaleMode=AutoScaleMode.Dpi;
-        BackColor=Color.White;
-        Add(new Label{Font=new Font("Segoe UI",18,FontStyle.Bold)},"Five Memories Spent With You",24,18,600,42);
-        Add(new Label(),"Русский перевод  •  Steam  •  Сборка 13840887  •  Lavoris-Sec",27,65,608,28);
-        Add(new Label(),"Папка игры",26,105,580,22);
-        Add(game,Discover(),27,130,482,29);Add(find,"Обзор…",519,128,103,30);
-        Add(new Label(),"Здесь будет создана временная подпапка для сборки",26,174,590,24);
-        Add(workspace,AutoWork(game.Text,false),27,201,482,28);Add(browse,"Изменить",519,199,103,30);
-        game.ReadOnly=workspace.ReadOnly=true;
-        find.Click+=(s,e)=>SelectPath(game);browse.Click+=(s,e)=>SelectPath(workspace);
-        Add(state,game.Text==""?"Игра не найдена. Нажмите «Обзор…».":"SHA-256 проверен. Резервная копия останется в steamapps.",27,250,592,46);
-        Add(beta,"Канал Beta",27,294,168,28);Add(details,"Что изменилось?",405,291,218,32);
-        details.Enabled=false;install.Enabled=false;
+    Setup() : base(false,Exe) {
+        Feed.Embedded();
+        game.Text=Discover();
+        workspace.Text=AutoWork(game.Text,false);
+        find.Click+=(s,e)=>SelectPath(game);
+        browse.Click+=(s,e)=>SelectPath(workspace);
         beta.CheckedChanged+=(s,e)=>RefreshChannel();
-        details.Click+=(s,e)=>{if(remote!=null)MessageBox.Show(this,remote.data.notes,"Версия "+remote.data.version);};
+        refreshButton.Click+=(s,e)=>RefreshChannel();
+        details.Click+=(s,e)=>MessageBox.Show(this,remote.data.notes,"Версия "+remote.data.version);
+        diagnose.Click+=(s,e)=>TestFiles(true);
+        logs.Click+=(s,e)=>{
+            try{Process.Start(Path.GetDirectoryName(Log));}
+            catch(Exception ex){MessageBox.Show(this,ex.Message);}
+        };
         Shown+=(s,e)=>RefreshChannel();
-        Add(busy,"",28,353,593,9);
-        Add(install,"Установить перевод",27,383,265,46);Add(restore,"Вернуть оригиналы",308,383,215,46);
-        install.BackColor=Color.FromArgb(72,52,146);install.ForeColor=Color.White;install.FlatStyle=FlatStyle.Flat;
-        Add(new Label(),"Перед установкой закройте игру. Сохранения не меняются.",26,441,610,26);
-        install.Click+=(s,e)=>Start(false);restore.Click+=(s,e)=>Start(true);
+        install.Click+=(s,e)=>{
+            if(Installed()==remote.data.version)TestFiles(false);
+            else Start(false);
+        };
+        restore.Click+=(s,e)=>Start(true);
         FormClosing+=(s,e)=>{if(running)e.Cancel=true;};
     }
     async void Start(bool undo) {
@@ -236,20 +309,22 @@ class Setup : Form {
         if(selected!=null && Version.TryParse(Installed(),out previous) && previous>new Version(selected.data.version))
             changes="Возврат с версии "+previous+" на более раннюю.\n"+changes;
         if(MessageBox.Show(changes+(undo?"Вернуть оригиналы":"Установить перевод")+" в папку\n"+target+"?",Text,MessageBoxButtons.YesNo)!=DialogResult.Yes)return;
-        running=true;++requestNo;beta.Enabled=details.Enabled=false;busy.Style=ProgressBarStyle.Marquee;
-        install.Enabled=restore.Enabled=find.Enabled=browse.Enabled=false;
+        running=true;Working(true);
+        hint.Text="Не запускайте игру до завершения операции.";
         try{
             await Task.Run(()=>Run(undo?"restore":"install",target,parent,
                 msg=>BeginInvoke((Action)(()=>state.Text=msg)),selected));
             state.Text=undo?"Оригиналы восстановлены.":"Перевод установлен. Запустите игру через Steam на английском языке.";
             MessageBox.Show(this,state.Text,Text);
         }catch(Exception e){state.Text="Операция не завершена.";MessageBox.Show(this,e.Message,Text,MessageBoxButtons.OK,MessageBoxIcon.Error);}
-        finally{running=false;beta.Enabled=restore.Enabled=find.Enabled=browse.Enabled=true;busy.Style=ProgressBarStyle.Blocks;RefreshChannel();}
+        finally{running=false;Working(false);RefreshChannel();}
     }
     [STAThread] static int Main(string[] args) {
         bool test=args.Length>0;
-        Log=Path.Combine(Path.GetTempPath(),"FiveMemories-RU-"+Guid.NewGuid().ToString("N")+".log");
+        var logsDir=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"FiveMemories-RU","logs");
+        Log=Path.Combine(logsDir,"Setup-"+DateTime.Now.ToString("yyyyMMdd-HHmmss")+".log");
         try {
+            Directory.CreateDirectory(logsDir);
             Check();
             if(test){
                 if(args.Length==1 && args[0]=="--check-beta"){
@@ -276,13 +351,12 @@ class Setup : Form {
             bool first;
             using(var mutex=new Mutex(true,@"Local\FiveMemoriesRUSetup",out first)){
                 if(!first)throw new Exception("Установщик уже открыт.");
-                Application.EnableVisualStyles();
-                Application.SetCompatibleTextRenderingDefault(false);
+                InstallerWindow.InitializeDisplay(false);
                 Application.Run(new Setup());
             }
             return 0;
         }catch(Exception e){
-            if(test){Console.Error.WriteLine(e);Append(e.ToString());}
+            if(test){Console.Error.WriteLine(e);if(Directory.Exists(logsDir))Append(e.ToString());}
             else MessageBox.Show(e.Message,"Five Memories",MessageBoxButtons.OK,MessageBoxIcon.Error);
             return 1;
         }
