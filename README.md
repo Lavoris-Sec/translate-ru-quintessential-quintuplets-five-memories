@@ -2,6 +2,8 @@
 
 **[Скачать установщик v1.0.1 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.1/QQ-FiveMemories-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.1/QQ-FiveMemories-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/tag/v1.0.1)
 
+🐟 [Новости проекта и обратная связь в Telegram](https://t.me/tqq_translate) 🐟
+
 Версия установщика **v1.0.1**, встроенного перевода **1.0.0**. Кнопка **Журналы** открывает папку с отчётами.
 
 Скачайте **оба файла** и оставьте их в одной папке. При каждом запуске `QQ-FiveMemories-RU-Setup.exe` сверяет свою контрольную сумму с соседним файлом `.exe.sha256`. Если браузер добавил к нему `.txt`, уберите это расширение. Архив Source code для установки не нужен.
