@@ -12,20 +12,34 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stock',type=Path,default=ROOT/'work/stock-local')
     parser.add_argument('--tools',type=Path,default=ROOT.parent/'tools/FreeMote')
-    parser.add_argument('--notes',required=True)
+    parser.add_argument('--notes')
+    parser.add_argument('--interactive',action='store_true')
     parser.add_argument('--version')
     parser.add_argument('--publish',action='store_true',help='Commit the catalog and publish Beta through GitHub Actions')
     parser.add_argument('--check-only',action='store_true')
     args=parser.parse_args()
     require(not (args.publish and args.check_only),'Choose one operation')
-    require(args.notes.strip() and len(args.notes)<=1500,'Empty or overlong notes')
+    if args.interactive:
+        require(not (args.publish or args.check_only or args.notes),'Choose one operation')
+    else:
+        require(args.notes and args.notes.strip() and len(args.notes)<=1500,'Empty or overlong notes')
     current=inspect_manifest(CANDIDATE)
     packets=check()
     changed={k for k in packets if sha(packets[k])!=current['components'][k]}
     major,minor,patch=map(int,current['version'].split('.'))
     version=args.version or f'{major}.{minor}.{patch+1}'
     print('Version',version,'changed:',sorted(changed))
-    if args.check_only or not changed:return
+    if not changed:
+        print('Изменений в каталогах нет. Публиковать нечего.')
+        return
+    if args.check_only:return
+    if args.interactive:
+        args.notes=input('Что изменилось для игроков? ').strip()
+        require(args.notes and len(args.notes)<=1500,'Empty or overlong notes')
+        if input(f'Собрать, подписать и отправить Beta {version} в main? Введите ДА для подтверждения. ').strip().lower()!='да':
+            print('Отменено.')
+            return
+        args.publish=True
     require(git('branch','--show-current')=='main','Switch to main')
     require(not git('diff','--cached','--name-only'),'Commit staged work separately')
     require(not git('diff','--name-only','HEAD','--','updates','docs/archive-hashes.json'),'Finish the previous release first')

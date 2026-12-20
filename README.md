@@ -7,9 +7,11 @@
 
 ## Установка
 
-**Автономный EXE подготовлен к тестированию.** Его исходники находятся в [installer](installer). Сборка для игроков распространяется отдельно от ZIP с исходным кодом. Перед публикацией проверяем перевод в игре.
+**Сейчас идёт тестирование Beta.** Публичного выпуска EXE пока нет. Тестовую сборку можно взять в разделе Artifacts успешного запуска [Сборки установщика](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/actions/workflows/installer.yml). Войдите в GitHub и распакуйте архив QQ-FiveMemories-RU. Срок хранения сборки 7 дней.
 
 Если у вас есть два файла одного выпуска, положите рядом `QQ-FiveMemories-RU-Setup.exe` и `QQ-FiveMemories-RU-Setup.exe.sha256`. Закройте игру и запустите EXE. Он сверит SHA-256 и автоматически подберёт папки игры и сборки. Проверьте путь и нажмите **Установить перевод**. По завершении выберите в Steam английский язык игры. Для отката используйте **Вернуть оригиналы**. Дополнительно скачивать Python, PowerShell, Node.js или FreeMote для EXE не нужно.
+
+Для обновления снова запустите тот же EXE. Он покажет доступную версию с GitHub. Нажмите **Что изменилось?**, затем **Обновить перевод**. По умолчанию выбран Stable. До первого стабильного выпуска включите **Канал Beta** для тестирования. Если канал недоступен, можно выбрать встроенную версию. Храните резерв оригиналов в `steamapps` до удаления перевода.
 
 На одном диске потребуется 32 ГиБ свободного места. Если диски разные, оставьте 26 ГиБ на рабочем и 6 ГиБ на игровом. [Инструкция для EXE и сборщика](installer/README.md).
 
@@ -78,6 +80,7 @@ python -B scripts/Release.py install --game "D:\SteamLibrary\steamapps\common\go
 ## Структура проекта
 
 - [translation](translation) содержит реплики и варианты выбора, [subtitles](translation/subtitles) содержит субтитры.
+- [updates](updates/README.md) описывает подготовку Beta, выпуск Stable и откат канала через GitHub Actions. На тестовой копии проверены частичное обновление сценариев и системных строк, повторный запуск и возврат десяти оригиналов. Проверка на отдельном чистом ПК ещё предстоит.
 - [installer](installer) содержит исходники графического EXE, упаковщик и список проверенных зависимостей. [Portable.py](scripts/Portable.py) собирает ту же версию без Node.js.
 - [Release.py](scripts/Release.py) управляет сборкой, установкой и откатом. [Build-Scenario.ps1](scripts/Build-Scenario.ps1) и [Verify-Scenario.cjs](scripts/Verify-Scenario.cjs) отвечают за сценарии.
 - [scripts/graphics](scripts/graphics) содержит сборщик графики, [каталог атласов](scripts/graphics/motion/motion.json), [системные строки](scripts/graphics/motion/config.json), рецепты изображений и проверку установки. [scripts/rebuild](scripts/rebuild) содержит правку Humming и ранние вспомогательные скрипты.
