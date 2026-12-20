@@ -12,6 +12,8 @@ function read(file){
 for(const f of expected){
  assert.deepEqual(read(path.join(dest,f)),read(path.join(src,f)),f);
 }
+const narrow=read(path.join(__dirname,'rebuild/opening.json'));
+const compact=s=>s.replace(/[А-Яа-яЁё](?=[а-яё])/gu,c=>narrow[c]||c);
 const folder=path.join(__dirname,'../translation');
 const docs=new Map(),seen=new Set();
 let choices=0,prompts=0;
@@ -42,7 +44,11 @@ for(const f of fs.readdirSync(folder).filter(f=>/^goto02-.*\.json$/.test(f))){
    verifyChoices(r.file,s,r.choices);
    if(r.prompt){
     const l=s.selectInfo.language[1];
-    assert.equal(l.text,r.prompt.translation);
+    if(r.file==='tu_01' && r.scene===1){
+     assert.equal(l.searchtext,r.prompt.translation);
+     assert.equal(l.speechtext,r.prompt.translation);
+     assert.equal(l.text,compact(r.prompt.translation));
+    }else assert.equal(l.text,r.prompt.translation);
     if(r.prompt.speaker)assert.equal(l.disp,r.prompt.speaker);
     prompts++;
    }
@@ -51,7 +57,7 @@ for(const f of fs.readdirSync(folder).filter(f=>/^goto02-.*\.json$/.test(f))){
    assert(!seen.has(id),id);
    seen.add(id);
    const [speaker,text]=scene(n,r.scene).texts[r.text][1][1];
-   assert.equal(text,r.translation,id);
+   assert.equal(text,id==='op_01_01:3:0'?compact(r.translation):r.translation,id);
    assert(text.trim(),id);
    if(r.speaker)assert.equal(speaker,r.speaker,id);
    assert(!/[а-яё][a-z]|[a-z][а-яё]/iu.test(text.replace(/\\n/g,' ')),id);

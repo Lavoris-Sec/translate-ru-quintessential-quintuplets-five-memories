@@ -34,7 +34,7 @@ def standard_label(row, size):
     group=row["file"]
     source=row["source"]
     is_menu=(group=="gamemode" and source.startswith("text_en#") and re.match(r"bt_0[0-8]",name))
-    is_settings=(group=="option" and source=="text_en" and re.match(r"tx_a0[1-9]",name))
+    is_settings=(group=="option" and source=="text_en" and re.fullmatch(r"tx_a0[1-9].*|tx_b10mainlang",name))
     if not (is_menu or is_settings):
         return None
     scale=3

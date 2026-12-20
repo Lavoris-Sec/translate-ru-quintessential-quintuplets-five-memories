@@ -1,4 +1,4 @@
-param([Parameter(Mandatory)][string]$Stock,[Parameter(Mandatory)][string]$FreeMote,[Parameter(Mandatory)][string]$Work)
+param([Parameter(Mandatory)][string]$Stock,[Parameter(Mandatory)][string]$FreeMote,[Parameter(Mandatory)][string]$Work,[string]$Python="python.exe")
 $ErrorActionPreference='Stop'
 $root=Split-Path $PSScriptRoot
 $inputRoot=Join-Path $Work 'scenario-input'
@@ -16,6 +16,8 @@ foreach($file in Get-ChildItem "$root/translation/goto02-*-choices.json" | Sort-
 }
 & node "$PSScriptRoot/Apply-ConfessionChoices.cjs" $sc
 if($LASTEXITCODE){throw 'Confession choices failed'}
+& $Python -B "$PSScriptRoot/rebuild/Opening.py" $sc
+if($LASTEXITCODE){throw "Opening typography failed"}
 & "$PSScriptRoot/graphics/motion/build.ps1" $inputRoot $built $FreeMote -Parts scenario
 & node "$PSScriptRoot/Verify-Scenario.cjs" $sc "$built/check/scenario/scenario"
 if($LASTEXITCODE){throw 'Scenario verification failed'}

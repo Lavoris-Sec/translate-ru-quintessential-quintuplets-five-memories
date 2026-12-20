@@ -45,8 +45,7 @@ def build(stock, tools, work):
     for stage in ('graphics/Build-Graphics.ps1','Build-Scenario.ps1'):
         print('Сборка',stage,flush=True)
         args = ['pwsh.exe','-NoProfile','-File',SCRIPTS/stage,'-Stock',stock,'-FreeMote',tools,'-Work',work]
-        if stage.startswith('graphics'):
-            args.extend(['-Python',sys.executable])
+        args.extend(['-Python',sys.executable])
         subprocess.run(args,cwd=ROOT,env=env,check=True)
     subprocess.run([sys.executable,'-B',SCRIPTS/'graphics/motion/Verify-Graphics.py',
                     work,tools,work/'motion-built'],cwd=ROOT,env=env,check=True)

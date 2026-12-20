@@ -78,6 +78,7 @@ def scenario(stock):
         save(path,doc,any("choices" in row for row in rows))
     save(index,listing,True)
     r.check((count,choices,prompts)==(21556,624,134),'Неполный каталог')
+    subprocess.run([sys.executable,'-B',ROOT/'scripts/rebuild/Opening.py',base],check=True)
     built=WORK/'scenario-built'
     note('Упаковка и сверка сценарного архива')
     subprocess.run([ROOT/'tools/ps/pwsh.exe','-NoProfile','-File',ROOT/'scripts/graphics/motion/build.ps1',

@@ -1,9 +1,11 @@
 from pathlib import Path
+from copy import deepcopy
+from Opening import forms
 from tempfile import TemporaryDirectory
 import hashlib, subprocess, sys
 from fontTools.ttLib import TTFont
 BASE={'font_info.psb.m':'12a2daa554b058da952696d37425a953874264508e6b351e8230156d50a7d2ff','font_body.bin':'e8523782af18a73cee8fe2a12b102d17e286660237d57067d92318bc2c808c17'}
-TARGET={'font_info.psb.m':'19e5cec1207be925fd936ab23e7c7570708b24c1fb85e238dfcdc125c15fa331','font_body.bin':'b3b42bf9bf1b81b1325c4cfb73904248774fa9a2b23c287c9575eccbe1e8cae2'}
+TARGET={'font_info.psb.m': '44dd5e09fdc97ed3baf09c60d2afe87bbca0cf375504c4ff8bbfe63f14986203', 'font_body.bin': '5a6026622987ff8fd551ad5d514d4a7165dd0d472980a380472116dc1db27667'}
 NAME='tt_humming-d.ttf.m'
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def require(ok,what):
@@ -35,8 +37,23 @@ def main():
                 adjusted=min(advance,g.xMax+35); changed+=adjusted!=advance
                 edit['hmtx'][n]=(adjusted,left)
             require(changed==63,'Unexpected number of changed glyphs')
+            # Extra glyphs allow shorter advances without moving any existing letters.
+            order=list(edit.getGlyphOrder())
+            for letter,alias in forms().items():
+                cp=ord(alias)
+                original=cmap[ord(letter)]
+                key='uni%04X'%cp
+                require(cp not in cmap and key not in order,'Reserved codepoint already in use')
+                order.append(key)
+                edit['glyf'][key]=deepcopy(inspect['glyf'][original])
+                advance,left=edit['hmtx'][original]
+                edit['hmtx'][key]=(advance-100,left)
+                edit['vmtx'][key]=edit['vmtx'][original]
+                for table in edit['cmap'].tables:
+                    if table.isUnicode():table.cmap[cp]=key
+            edit.setGlyphOrder(order)
             edit.save(work,reorderTables=False)
-        require(sha(work)=='dcb083b489ad226513ac0a3dd9afcdd90f6b12c90cd34eb8b77505b420126e27','Edited font differs from checked +35 baseline')
+        require(sha(work)=='b2c0e1eb384cdb9da6fa1c49d3965ee027923e892f9ad1eda254d125461cd409','Opening font differs from reference')
         work.replace(font)
         packed.mkdir()
         subprocess.run([str(tools/'PsBuild.exe'),'info-psb',str(stage/'font_info.psb.m.json')],cwd=packed,check=True)
@@ -44,5 +61,5 @@ def main():
         unpack(tools/'PsbDecompile.exe',packed/'font_info.psb.m',verify)
         require(all(sha(p)==(sha(font) if p.name==NAME else saved[p.name]) for p in (verify/'font').iterdir()),'Roundtrip font mismatch')
         packed.rename(out)
-    print('PASS: exact verified Cyrillic +35 font archive pair')
+    print('PASS: exact verified Cyrillic +35 with opening variants')
 if __name__=='__main__': main()

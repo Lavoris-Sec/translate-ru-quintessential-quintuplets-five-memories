@@ -38,7 +38,7 @@ def main():
                 if set(rel.parts)&{'__pycache__','test','tests','site-packages','ensurepip','tkinter','idlelib','venv'}:continue
                 if f.is_file() and f.suffix in ('.pyd','.dll','.py','.txt') and not f.name.startswith(('_test','_tkinter')):
                     z.write(f,'runtime/'+rel.as_posix())
-        files=['scripts/Release.py','scripts/Portable.py','scripts/Apply-OkiSubtitles.py','scripts/rebuild/Patch-HummingFont.py',
+        files=['scripts/Release.py','scripts/Portable.py','scripts/Apply-OkiSubtitles.py','scripts/rebuild/Patch-HummingFont.py','scripts/rebuild/Opening.py','scripts/rebuild/opening.json',
                'docs/archive-hashes.json','requirements.txt','installer/NOTICE.txt']
         for d in ['scripts/graphics','translation']:
             files.extend(f.relative_to(ROOT).as_posix() for f in sorted((ROOT/d).rglob('*'))

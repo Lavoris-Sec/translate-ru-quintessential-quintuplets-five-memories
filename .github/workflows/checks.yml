@@ -1,0 +1,19 @@
+name: Проверка перевода
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -B updates/Publish.py check
+      - run: pwsh -NoProfile -File updates/Verify.ps1 updates/candidate.json
+      - run: python3 -m compileall -q scripts installer updates
+

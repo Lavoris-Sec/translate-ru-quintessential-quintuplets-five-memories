@@ -1,0 +1,53 @@
+name: Публикация перевода
+on:
+  push:
+    branches: [main]
+    paths: ['updates/candidate.json']
+  workflow_dispatch:
+    inputs:
+      operation:
+        type: choice
+        description: Действие
+        required: true
+        options:
+          - beta
+          - stable
+          - rollback
+      version:
+        type: string
+        description: Версия для Stable или отката, например 1.0.0
+        required: false
+permissions:
+  contents: write
+concurrency:
+  group: goto02-publish
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Проверить подпись, пакеты и обновить канал
+        env:
+          MODE: ${{ inputs.operation || 'beta' }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          feed="$RUNNER_TEMP/distribution"
+          if git ls-remote --exit-code origin refs/heads/distribution; then
+            git fetch origin refs/heads/distribution
+            git worktree add --detach "$feed" FETCH_HEAD
+          else
+            git worktree add --detach "$feed" HEAD
+            git -C "$feed" switch --orphan distribution
+          fi
+          python3 -B updates/Publish.py "$MODE" --version "$VERSION" --feed "$feed"
+          git -C "$feed" config user.name "github-actions[bot]"
+          git -C "$feed" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$feed" add --all
+          if ! git -C "$feed" diff --cached --quiet; then
+            git -C "$feed" commit -m "Five Memories RU $MODE $GITHUB_SHA"
+            git -C "$feed" push origin HEAD:refs/heads/distribution
+          fi
+
