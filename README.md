@@ -1,6 +1,6 @@
 # Русификатор The Quintessential Quintuplets: Five Memories Spent With You
 
-[Скачать ZIP исходников](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/archive/refs/heads/main.zip) · [Что проверено](#проверка) · [Сборка](#сборка-из-исходников) · [Сообщить об ошибке](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/issues)
+[Как устроены обновления](ABOUT_UPDATES.md) · [Скачать ZIP исходников](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/archive/refs/heads/main.zip) · [Что проверено](#проверка) · [Сборка](#сборка-из-исходников) · [Сообщить об ошибке](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/issues)
 
 > [!IMPORTANT]
 > Это неофициальный некоммерческий перевод. Нужна легальная Steam-копия для Windows, AppID `2507620`, BuildID `13840887`. В архиве нет игры, её шрифтов и сторонних программ. Все права на оригинал принадлежат правообладателям. По вопросам использования материалов свяжитесь с владельцем репозитория или откройте issue.
