@@ -1,5 +1,7 @@
 # Русификатор The Quintessential Quintuplets: Five Memories Spent With You
 
+[![Скачивания установщика за все выпуски](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FLavoris-Sec%2Ftranslate-ru-quintessential-quintuplets-five-memories%2Fbadges%2Fdownloads.json&logo=github&style=flat-square)](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases)
+
 **[Скачать установщик v1.0.1 для Windows x64](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.1/QQ-FiveMemories-RU-Setup.exe)** · **[Скачать файл SHA-256](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/download/v1.0.1/QQ-FiveMemories-RU-Setup.exe.sha256)** · [Страница выпуска](https://github.com/Lavoris-Sec/translate-ru-quintessential-quintuplets-five-memories/releases/tag/v1.0.1)
 
 🐟 [Новости проекта и обратная связь в Telegram](https://t.me/tqq_translate) 🐟
